@@ -1,0 +1,35 @@
+model: openai/gpt-5-6-luna
+provider: openai
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit_with_optional_writes
+cache_write_durations:
+  - 30m
+  - 12h
+tiers:
+  - id: short-context
+    label: Short context
+    note: ≤ 272K input tokens
+    when:
+      input_tokens:
+        lte: 272000
+    input: 0.2
+    output: 1.2
+    cache_read: 0.02
+    cache_write:
+      30m: 0.25
+      12h: 0.5
+  - id: long-context
+    label: Long context
+    note: "> 272K input tokens"
+    when:
+      input_tokens:
+        gt: 272000
+    input: 0.4
+    output: 1.8
+    cache_read: 0.04
+    cache_write:
+      30m: 0.5
+      12h: 1
+checked_on: 2026-12-10

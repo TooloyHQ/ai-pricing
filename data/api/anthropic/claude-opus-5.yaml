@@ -1,0 +1,19 @@
+model: anthropic/claude-opus-5
+provider: anthropic
+status: active
+currency: USD
+unit: per_mtok
+caching: explicit
+cache_write_durations:
+  - 5m
+  - 1h
+tiers:
+  - id: standard
+    label: Standard
+    input: 5
+    output: 25
+    cache_read: 0.5
+    cache_write:
+      5m: 6.25
+      1h: 10
+checked_on: 2026-12-10

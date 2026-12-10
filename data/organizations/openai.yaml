@@ -1,0 +1,10 @@
+id: openai
+name: OpenAI
+website: https://openai.com
+pricing_pages:
+  subscriptions:
+    url: https://chatgpt.com/pricing
+    label: ChatGPT pricing
+  api:
+    url: https://developers.openai.com/api/docs/pricing
+    label: OpenAI API pricing

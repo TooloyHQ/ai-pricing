@@ -1,0 +1,55 @@
+id,billing,provider_name,developer_name,model_name,subscription_name,market,period,currency,price,monthly_tokens,monthly_tokens_confidence,input_per_mtok,output_per_mtok,cache_read_per_mtok,cache_write_per_mtok,cache_write_duration,context_tokens,blended_per_mtok,limits_raw,source_url,checked_on
+anthropic/claude-fable-5-1@api,usage,Anthropic,Anthropic,Claude Fable 5.1,,,,USD,,,,10,50,0.25,12.5,5m,1000000,0.805,,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-10
+anthropic/claude-fable-5-2@api,usage,Anthropic,Anthropic,Claude Fable 5.2,,,,USD,,,,8,40,0.2,10,5m,1000000,0.644,,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-10
+anthropic/claude-fable-5@api,usage,Anthropic,Anthropic,Claude Fable 5,,,,USD,,,,10,50,1,12.5,5m,1000000,1.5325,,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-10
+anthropic/claude-haiku-5-5@api,usage,Anthropic,Anthropic,Claude Haiku 5.5,,,,USD,,,,0.1,0.5,0.01,0.125,5m,,0.015325,,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-10
+anthropic/claude-max/claude-fable-5-2@US-monthly,subscription,Anthropic,Anthropic,Claude Fable 5.2,Claude Max,US,monthly,USD,100,,,,,,,,1000000,,"Included, up to half your weekly limit; 5x Pro usage every 5 hours and every week",https://claude.com/pricing,2026-12-09
+anthropic/claude-max/claude-haiku-5-5@US-monthly,subscription,Anthropic,Anthropic,Claude Haiku 5.5,Claude Max,US,monthly,USD,100,,,,,,,,,,5x Pro usage every 5 hours and every week,https://claude.com/pricing,2026-12-09
+anthropic/claude-max/claude-opus-5-5@US-monthly,subscription,Anthropic,Anthropic,Claude Opus 5.5,Claude Max,US,monthly,USD,100,,,,,,,,1000000,,5x Pro usage every 5 hours and every week,https://claude.com/pricing,2026-12-09
+anthropic/claude-max/claude-sonnet-5-5@US-monthly,subscription,Anthropic,Anthropic,Claude Sonnet 5.5,Claude Max,US,monthly,USD,100,,,,,,,,1000000,,5x Pro usage every 5 hours and every week,https://claude.com/pricing,2026-12-09
+anthropic/claude-opus-5-5@api,usage,Anthropic,Anthropic,Claude Opus 5.5,,,,USD,,,,4,20,0.2,5,5m,1000000,0.419,,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-10
+anthropic/claude-opus-5@api,usage,Anthropic,Anthropic,Claude Opus 5,,,,USD,,,,5,25,0.5,6.25,5m,1000000,0.76625,,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-10
+anthropic/claude-pro/claude-haiku-5-5@US-monthly,subscription,Anthropic,Anthropic,Claude Haiku 5.5,Claude Pro,US,monthly,USD,20,,,,,,,,,,"More usage than Free, every 5 hours and every week",https://claude.com/pricing,2026-12-09
+anthropic/claude-pro/claude-opus-5-5@US-monthly,subscription,Anthropic,Anthropic,Claude Opus 5.5,Claude Pro,US,monthly,USD,20,,,,,,,,1000000,,"More usage than Free, every 5 hours and every week",https://claude.com/pricing,2026-12-09
+anthropic/claude-pro/claude-sonnet-5-5@US-monthly,subscription,Anthropic,Anthropic,Claude Sonnet 5.5,Claude Pro,US,monthly,USD,20,,,,,,,,1000000,,"More usage than Free, every 5 hours and every week",https://claude.com/pricing,2026-12-09
+anthropic/claude-sonnet-5-5@api,usage,Anthropic,Anthropic,Claude Sonnet 5.5,,,,USD,,,,2,10,0.1,2.5,5m,1000000,0.2095,,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-10
+anthropic/claude-sonnet-5@api,usage,Anthropic,Anthropic,Claude Sonnet 5,,,,USD,,,,2,10,0.2,2.5,5m,1000000,0.3065,,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-10
+anthropic/claude-ultra/claude-fable-5-2@US-monthly,subscription,Anthropic,Anthropic,Claude Fable 5.2,Claude Ultra,US,monthly,USD,200,,,,,,,,1000000,,"Included; 10x Pro usage every week, no 5-hour limit",https://claude.com/pricing,2026-12-09
+anthropic/claude-ultra/claude-haiku-5-5@US-monthly,subscription,Anthropic,Anthropic,Claude Haiku 5.5,Claude Ultra,US,monthly,USD,200,,,,,,,,,,10x Pro usage every week; no 5-hour limit,https://claude.com/pricing,2026-12-09
+anthropic/claude-ultra/claude-opus-5-5@US-monthly,subscription,Anthropic,Anthropic,Claude Opus 5.5,Claude Ultra,US,monthly,USD,200,,,,,,,,1000000,,10x Pro usage every week; no 5-hour limit,https://claude.com/pricing,2026-12-09
+anthropic/claude-ultra/claude-sonnet-5-5@US-monthly,subscription,Anthropic,Anthropic,Claude Sonnet 5.5,Claude Ultra,US,monthly,USD,200,,,,,,,,1000000,,10x Pro usage every week; no 5-hour limit,https://claude.com/pricing,2026-12-09
+google/gemini-3-8-flash@api,usage,Google,Google,Gemini 3.8 Flash,,,,USD,,,,0.75,3.75,0.075,,,,0.11025,,https://aistudio.google.com/docs/pricing,2026-12-10
+google/gemini-4-carbon@api,usage,Google,Google,Gemini 4 Carbon,,,,USD,,,,4,20,0.2,,,,0.394,,https://aistudio.google.com/docs/pricing,2026-12-10
+google/gemini-4-hydrogen@api,usage,Google,Google,Gemini 4 Hydrogen,,,,USD,,,,1.5,7.5,0.075,,,1000000,0.14775,,https://aistudio.google.com/docs/pricing,2026-12-10
+google/gemini-4-neon@api,usage,Google,Google,Gemini 4 Neon,,,,USD,,,,3,15,0.15,,,1000000,0.2955,,https://aistudio.google.com/docs/pricing,2026-12-10
+google/google-ai-plus/gemini-4-hydrogen@US-monthly,subscription,Google,Google,Gemini 4 Hydrogen,Google AI Plus,US,monthly,USD,4.99,,,,,,,,1000000,,2x higher than standard limits,https://gemini.google/us/subscriptions/,2026-12-09
+google/google-ai-pro/gemini-4-hydrogen@US-monthly,subscription,Google,Google,Gemini 4 Hydrogen,Google AI Pro,US,monthly,USD,19.99,,,,,,,,1000000,,4x higher than standard limits,https://gemini.google/us/subscriptions/,2026-12-09
+google/google-ai-pro/gemini-4-neon@US-monthly,subscription,Google,Google,Gemini 4 Neon,Google AI Pro,US,monthly,USD,19.99,,,,,,,,1000000,,4x higher than standard limits,https://gemini.google/us/subscriptions/,2026-12-09
+google/google-ai-ultra-20x/gemini-4-carbon@US-monthly,subscription,Google,Google,Gemini 4 Carbon,Google AI Ultra 20x,US,monthly,USD,199.99,,,,,,,,,,20x higher usage limits than AI Pro,https://gemini.google/us/subscriptions/,2026-12-09
+google/google-ai-ultra-20x/gemini-4-hydrogen@US-monthly,subscription,Google,Google,Gemini 4 Hydrogen,Google AI Ultra 20x,US,monthly,USD,199.99,,,,,,,,1000000,,20x higher usage limits than AI Pro,https://gemini.google/us/subscriptions/,2026-12-09
+google/google-ai-ultra-20x/gemini-4-neon@US-monthly,subscription,Google,Google,Gemini 4 Neon,Google AI Ultra 20x,US,monthly,USD,199.99,,,,,,,,1000000,,20x higher usage limits than AI Pro,https://gemini.google/us/subscriptions/,2026-12-09
+google/google-ai-ultra-5x/gemini-4-carbon@US-monthly,subscription,Google,Google,Gemini 4 Carbon,Google AI Ultra 5x,US,monthly,USD,99.99,,,,,,,,,,5x higher usage limits than AI Pro,https://gemini.google/us/subscriptions/,2026-12-09
+google/google-ai-ultra-5x/gemini-4-hydrogen@US-monthly,subscription,Google,Google,Gemini 4 Hydrogen,Google AI Ultra 5x,US,monthly,USD,99.99,,,,,,,,1000000,,5x higher usage limits than AI Pro,https://gemini.google/us/subscriptions/,2026-12-09
+google/google-ai-ultra-5x/gemini-4-neon@US-monthly,subscription,Google,Google,Gemini 4 Neon,Google AI Ultra 5x,US,monthly,USD,99.99,,,,,,,,1000000,,5x higher usage limits than AI Pro,https://gemini.google/us/subscriptions/,2026-12-09
+openai/chatgpt-plus/gpt-6-2-sol@US-monthly,subscription,OpenAI,OpenAI,GPT-6.2 Sol,ChatGPT Plus,US,monthly,USD,20,,,,,,,,,,Expanded messages and uploads; limits apply,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-plus/gpt-6-astra@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Astra,ChatGPT Plus,US,monthly,USD,20,,,,,,,,,,Expanded messages and uploads; limits apply,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-plus/gpt-6-luna@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Luna,ChatGPT Plus,US,monthly,USD,20,,,,,,,,,,Expanded messages and uploads; limits apply,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-pro-100/gpt-6-2-sol@US-monthly,subscription,OpenAI,OpenAI,GPT-6.2 Sol,ChatGPT Pro 100,US,monthly,USD,100,,,,,,,,,,Expanded; twice the previous Work and Codex allowance,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-pro-100/gpt-6-astra@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Astra,ChatGPT Pro 100,US,monthly,USD,100,,,,,,,,,,Expanded; twice the previous Work and Codex allowance,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-pro-100/gpt-6-luna@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Luna,ChatGPT Pro 100,US,monthly,USD,100,,,,,,,,,,Expanded; twice the previous Work and Codex allowance,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-pro-200/gpt-6-2-sol@US-monthly,subscription,OpenAI,OpenAI,GPT-6.2 Sol,ChatGPT Pro 200,US,monthly,USD,200,,,,,,,,,,Expanded; more usage than Pro 100,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-pro-200/gpt-6-astra@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Astra,ChatGPT Pro 200,US,monthly,USD,200,,,,,,,,,,Expanded; more usage than Pro 100,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-pro-200/gpt-6-luna@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Luna,ChatGPT Pro 200,US,monthly,USD,200,,,,,,,,,,Expanded; more usage than Pro 100,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-pro-500/gpt-6-2-sol@US-monthly,subscription,OpenAI,OpenAI,GPT-6.2 Sol,ChatGPT Pro 500,US,monthly,USD,500,,,,,,,,,,Expanded; highest included usage of the Pro plans,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-pro-500/gpt-6-astra@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Astra,ChatGPT Pro 500,US,monthly,USD,500,,,,,,,,,,Expanded; highest included usage of the Pro plans,https://chatgpt.com/pricing,2026-12-09
+openai/chatgpt-pro-500/gpt-6-luna@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Luna,ChatGPT Pro 500,US,monthly,USD,500,,,,,,,,,,Expanded; highest included usage of the Pro plans,https://chatgpt.com/pricing,2026-12-09
+openai/gpt-5-6-luna@api,usage,OpenAI,OpenAI,GPT-5.6 Luna,,,,USD,,,,0.2,1.2,0.02,0.25,30m,,0.0304,,https://developers.openai.com/api/docs/pricing,2026-12-10
+openai/gpt-5-6-sol@api,usage,OpenAI,OpenAI,GPT-5.6 Sol,,,,USD,,,,5,30,0.5,6.25,30m,,0.76,,https://developers.openai.com/api/docs/pricing,2026-12-10
+openai/gpt-5-6-terra@api,usage,OpenAI,OpenAI,GPT-5.6 Terra,,,,USD,,,,2,12,0.2,2.5,30m,,0.304,,https://developers.openai.com/api/docs/pricing,2026-12-10
+openai/gpt-6-1-sol@api,usage,OpenAI,OpenAI,GPT-6.1 Sol,,,,USD,,,,2,10,0.1,2.5,30m,,0.197,,https://developers.openai.com/api/docs/pricing,2026-12-10
+openai/gpt-6-1-terra@api,usage,OpenAI,OpenAI,GPT-6.1 Terra,,,,USD,,,,1,5,0.05,1.25,30m,,0.0985,,https://developers.openai.com/api/docs/pricing,2026-12-10
+openai/gpt-6-2-astra@api,usage,OpenAI,OpenAI,GPT-6.2 Astra,,,,USD,,,,8,40,0.4,10,30m,,0.788,,https://developers.openai.com/api/docs/pricing,2026-12-10
+openai/gpt-6-2-sol@api,usage,OpenAI,OpenAI,GPT-6.2 Sol,,,,USD,,,,2,10,0.1,2.5,30m,,0.197,,https://developers.openai.com/api/docs/pricing,2026-12-10
+openai/gpt-6-astra@api,usage,OpenAI,OpenAI,GPT-6 Astra,,,,USD,,,,10,50,1,12.5,30m,,1.47,,https://developers.openai.com/api/docs/pricing,2026-12-10
+openai/gpt-6-luna@api,usage,OpenAI,OpenAI,GPT-6 Luna,,,,USD,,,,0.1,0.5,0.01,0.125,30m,,0.0147,,https://developers.openai.com/api/docs/pricing,2026-12-10
+openai/gpt-6-sol@api,usage,OpenAI,OpenAI,GPT-6 Sol,,,,USD,,,,2,10,0.2,2.5,30m,,0.294,,https://developers.openai.com/api/docs/pricing,2026-12-10

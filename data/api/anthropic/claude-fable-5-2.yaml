@@ -1,0 +1,19 @@
+model: anthropic/claude-fable-5-2
+provider: anthropic
+status: active
+currency: USD
+unit: per_mtok
+caching: explicit
+cache_write_durations:
+  - 5m
+  - 1h
+tiers:
+  - id: standard
+    label: Standard
+    input: 8
+    output: 40
+    cache_read: 0.2
+    cache_write:
+      5m: 10
+      1h: 16
+checked_on: 2026-12-10

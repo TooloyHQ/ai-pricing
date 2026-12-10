@@ -1,0 +1,29 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.28.1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      # validate, then rebuild dist/v1; the committed dist/ must match the data.
+      - run: pnpm build
+      - name: dist/ is up to date
+        run: |
+          git add -N dist
+          git diff --exit-code -- dist || { echo "dist/ is out of date: run pnpm build and commit it"; exit 1; }

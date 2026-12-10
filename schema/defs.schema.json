@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TooloyHQ/ai-pricing/main/schema/defs.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "orgId": {
+      "$ref": "#/$defs/slug"
+    },
+    "entityId": {
+      "description": "<organization>/<slug>, stable once published.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*/[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "enum": [
+        "active",
+        "deprecated",
+        "retired"
+      ]
+    },
+    "market": {
+      "description": "ISO 3166-1 alpha-2 country code where the subscription is bought.",
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "currency": {
+      "description": "ISO 4217 code.",
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "price": {
+      "type": "number",
+      "minimum": 0
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "page": {
+      "description": "An official page, with a short name for links.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "label"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "checkedOn": {
+      "description": "Date someone last confirmed the value on the provider's pricing page (organizations pricing_pages).",
+      "$ref": "#/$defs/date"
+    }
+  }
+}

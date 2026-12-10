@@ -1,0 +1,18 @@
+id: anthropic/claude-pro
+provider: anthropic
+name: Claude Pro
+status: active
+limits_raw: More usage than Free, every 5 hours and every week
+models:
+  - model: anthropic/claude-opus-5-5
+  - model: anthropic/claude-sonnet-5-5
+  - model: anthropic/claude-haiku-5-5
+prices:
+  - market: US
+    period: monthly
+    amount: 20
+    currency: USD
+    tax_included: false
+    checked_on: 2026-12-09
+notes:
+  - Official monthly-billing price and usage wording; the page lists Opus, Sonnet and Haiku, recorded as the current versions. $17/mo billed annually. Fable is only available on Pro through usage credits, so it is not listed.

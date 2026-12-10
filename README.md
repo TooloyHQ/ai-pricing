@@ -1,0 +1,61 @@
+# ai-pricing
+
+An open dataset of AI subscription plans and pay-as-you-go API prices, with each provider's official pricing pages and a check date on every value.
+
+- **Subscriptions**: price per market, included models and the provider's usage-limit wording. Estimates of monthly tokens are a separate layer, each computed from evidence kept in `raw/evidence/`.
+- **API**: base price per 1M tokens plus structured tiers (long context, cache write durations, dated rates, service tiers).
+- **Coverage**: Anthropic, OpenAI and Google; US monthly subscription prices. See [CHANGELOG.md](CHANGELOG.md).
+
+## Use the data
+
+Read the generated files in [`dist/v1/`](dist/v1/), pinned to a release tag (`vX.Y.Z`, see [CHANGELOG.md](CHANGELOG.md)):
+
+```
+https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.1/dist/v1/offers.json
+```
+
+Releases before `v1.0.0` may still change the shape of `dist/v1`; pin an exact tag.
+
+| File | Contents |
+| --- | --- |
+| `offers.json` / `offers.csv` | One row per subscription × model × market × period, and per API price; flat fields and a blended price |
+| `models.json`, `subscriptions.json`, `api.json`, `usage.json`, `organizations.json` | The `data/` records as JSON |
+| `manifest.json` | sha256, size and record count of each file |
+
+Field meanings and rules are in [CONVENTIONS.md](CONVENTIONS.md); JSON Schemas for the records are in [`schema/`](schema/). `dist/v1` keeps its shape; breaking changes go to `dist/v2`.
+
+## Repository layout
+
+```
+raw/        append-only evidence (page snapshots, measurements, community reports)
+data/       the adopted values, one YAML file per record (edit these)
+schema/     JSON Schema for each record type
+scripts/    validate.mjs, build.mjs
+dist/v1/    generated, do not edit
+```
+
+| `data/` directory | One file per | Contents |
+| --- | --- | --- |
+| `organizations/` | company | Model developers and sellers (one list for both) |
+| `models/<developer>/` | model | Model-level facts: name, status, context window. No prices |
+| `subscriptions/<provider>/` | subscription plan | Included models, the provider's usage-limit wording, price per market and billing period |
+| `api/<provider>/` | model sold through an API | Base price per 1M tokens and conditional tiers (context length, cache write duration, dated rates) |
+| `usage/<provider>/` | subscription | Estimated monthly tokens per included model, never official, each computed from `raw/evidence/` |
+
+## Contribute
+
+```
+pnpm install
+pnpm validate   # schema, references, dates
+pnpm build      # validate, then regenerate dist/v1
+```
+
+Change `data/`, set `checked_on` to the day you confirmed the value on the provider's page (`pricing_pages` in `data/organizations/`), then commit the rebuilt `dist/`. Sources are listed in [SOURCES.md](SOURCES.md).
+
+## License
+
+- Data (`data/`, `raw/`, `dist/`): [CC BY 4.0](LICENSE-DATA). Credit "TooloyHQ/ai-pricing" with a link to this repository.
+- Code (`scripts/`, `schema/`): [MIT](LICENSE).
+- Third-party evidence keeps its own license; see [SOURCES.md](SOURCES.md).
+
+Prices change; check `checked_on` and the provider's page before relying on a value.

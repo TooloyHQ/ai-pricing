@@ -1,0 +1,10 @@
+id: google
+name: Google
+website: https://ai.google
+pricing_pages:
+  subscriptions:
+    url: https://gemini.google/us/subscriptions/
+    label: Google AI plans (US)
+  api:
+    url: https://aistudio.google.com/docs/pricing
+    label: Gemini API pricing

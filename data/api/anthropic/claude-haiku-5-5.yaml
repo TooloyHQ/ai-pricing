@@ -1,0 +1,35 @@
+model: anthropic/claude-haiku-5-5
+provider: anthropic
+status: active
+currency: USD
+unit: per_mtok
+caching: explicit
+cache_write_durations:
+  - 5m
+  - 1h
+tiers:
+  - id: standard
+    label: Prompts ≤ 100K
+    note: ≤ 100K prompt tokens, cache reads and writes included
+    when:
+      prompt_tokens:
+        lte: 100000
+    input: 0.1
+    output: 0.5
+    cache_read: 0.01
+    cache_write:
+      5m: 0.125
+      1h: 0.2
+  - id: long-prompt
+    label: Prompts > 100K
+    note: "> 100K prompt tokens; the whole request is billed at these prices"
+    when:
+      prompt_tokens:
+        gt: 100000
+    input: 0.5
+    output: 2.5
+    cache_read: 0.05
+    cache_write:
+      5m: 0.625
+      1h: 1
+checked_on: 2026-12-10

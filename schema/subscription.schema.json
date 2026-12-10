@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TooloyHQ/ai-pricing/main/schema/subscription.schema.json",
+  "title": "Subscription",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "provider",
+    "name",
+    "status",
+    "models",
+    "prices"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "defs.schema.json#/$defs/entityId"
+    },
+    "provider": {
+      "$ref": "defs.schema.json#/$defs/orgId"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "$ref": "defs.schema.json#/$defs/status"
+    },
+    "limits_raw": {
+      "description": "The provider's own usage-limit wording for the subscription.",
+      "type": "string"
+    },
+    "models": {
+      "description": "Models included in the subscription.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "model"
+        ],
+        "properties": {
+          "model": {
+            "$ref": "defs.schema.json#/$defs/entityId"
+          },
+          "limits_raw": {
+            "description": "Overrides the subscription-level wording for this model.",
+            "type": "string"
+          }
+        }
+      }
+    },
+    "prices": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "market",
+          "period",
+          "amount",
+          "currency",
+          "checked_on"
+        ],
+        "properties": {
+          "market": {
+            "$ref": "defs.schema.json#/$defs/market"
+          },
+          "period": {
+            "enum": [
+              "monthly",
+              "annual"
+            ]
+          },
+          "amount": {
+            "description": "Price per period in the original currency.",
+            "$ref": "defs.schema.json#/$defs/price"
+          },
+          "currency": {
+            "$ref": "defs.schema.json#/$defs/currency"
+          },
+          "tax_included": {
+            "type": "boolean"
+          },
+          "checked_on": {
+            "$ref": "defs.schema.json#/$defs/checkedOn"
+          }
+        }
+      }
+    },
+    "notes": {
+      "$ref": "defs.schema.json#/$defs/notes"
+    }
+  }
+}

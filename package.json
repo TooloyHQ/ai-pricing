@@ -1,0 +1,20 @@
+{
+  "name": "ai-pricing",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Open dataset of AI subscription plans and API prices, with sources.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/validate.mjs && node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "yaml": "2.9.1"
+  }
+}

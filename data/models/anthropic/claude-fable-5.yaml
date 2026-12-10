@@ -1,0 +1,6 @@
+id: anthropic/claude-fable-5
+developer: anthropic
+name: Claude Fable 5
+status: active
+context_tokens: 1000000
+checked_on: 2026-12-10

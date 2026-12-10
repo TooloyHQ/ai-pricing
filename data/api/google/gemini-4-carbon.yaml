@@ -1,0 +1,15 @@
+model: google/gemini-4-carbon
+provider: google
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: standard
+    label: Standard
+    input: 4
+    output: 20
+    cache_read: 0.2
+checked_on: 2026-12-10
+notes:
+  - Cache read excludes the separate cache storage charge.

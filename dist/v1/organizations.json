@@ -1,0 +1,47 @@
+[
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "website": "https://www.anthropic.com",
+    "pricing_pages": {
+      "subscriptions": {
+        "url": "https://claude.com/pricing",
+        "label": "Claude plans & pricing"
+      },
+      "api": {
+        "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "label": "Claude API pricing"
+      }
+    }
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "website": "https://ai.google",
+    "pricing_pages": {
+      "subscriptions": {
+        "url": "https://gemini.google/us/subscriptions/",
+        "label": "Google AI plans (US)"
+      },
+      "api": {
+        "url": "https://aistudio.google.com/docs/pricing",
+        "label": "Gemini API pricing"
+      }
+    }
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "website": "https://openai.com",
+    "pricing_pages": {
+      "subscriptions": {
+        "url": "https://chatgpt.com/pricing",
+        "label": "ChatGPT pricing"
+      },
+      "api": {
+        "url": "https://developers.openai.com/api/docs/pricing",
+        "label": "OpenAI API pricing"
+      }
+    }
+  }
+]

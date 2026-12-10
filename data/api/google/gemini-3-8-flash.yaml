@@ -1,0 +1,26 @@
+model: google/gemini-3-8-flash
+provider: google
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: limited-time
+    label: Through Dec 31, 2026
+    note: Time-limited rates
+    when:
+      valid_until: 2026-12-31
+    input: 0.75
+    output: 3.75
+    cache_read: 0.075
+  - id: standard
+    label: From Jan 1, 2027
+    note: Standard rates after the time-limited period
+    when:
+      valid_from: 2027-01-01
+    input: 1.5
+    output: 7.5
+    cache_read: 0.15
+checked_on: 2026-12-10
+notes:
+  - Cache read excludes the separate cache storage charge.

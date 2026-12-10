@@ -1,0 +1,10 @@
+id: anthropic
+name: Anthropic
+website: https://www.anthropic.com
+pricing_pages:
+  subscriptions:
+    url: https://claude.com/pricing
+    label: Claude plans & pricing
+  api:
+    url: https://platform.claude.com/docs/en/about-claude/pricing
+    label: Claude API pricing

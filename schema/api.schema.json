@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TooloyHQ/ai-pricing/main/schema/api.schema.json",
+  "title": "Pay-as-you-go API price of one model at one provider",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "model",
+    "provider",
+    "status",
+    "currency",
+    "unit",
+    "caching",
+    "tiers",
+    "checked_on"
+  ],
+  "properties": {
+    "model": {
+      "$ref": "defs.schema.json#/$defs/entityId"
+    },
+    "provider": {
+      "$ref": "defs.schema.json#/$defs/orgId"
+    },
+    "status": {
+      "$ref": "defs.schema.json#/$defs/status"
+    },
+    "currency": {
+      "$ref": "defs.schema.json#/$defs/currency"
+    },
+    "unit": {
+      "description": "All prices in this file are per 1M tokens.",
+      "const": "per_mtok"
+    },
+    "caching": {
+      "description": "explicit: writes are billed whenever caching is used; implicit: no write price; implicit_with_optional_writes: automatic caching plus opt-in paid writes.",
+      "enum": [
+        "none",
+        "explicit",
+        "implicit",
+        "implicit_with_optional_writes"
+      ]
+    },
+    "cache_write_durations": {
+      "description": "Keys of every tier's cache_write map, in display order, e.g. [5m, 1h].",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9]+[mhd]$"
+      }
+    },
+    "tiers": {
+      "description": "The first tier is the base (standard service, shortest context, current) price.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/tier"
+      }
+    },
+    "checked_on": {
+      "$ref": "defs.schema.json#/$defs/checkedOn"
+    },
+    "notes": {
+      "$ref": "defs.schema.json#/$defs/notes"
+    }
+  },
+  "$defs": {
+    "range": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "gt": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "lte": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "tier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "input",
+        "output"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "defs.schema.json#/$defs/slug"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string"
+        },
+        "when": {
+          "description": "Conditions under which the tier applies; absent means always.",
+          "type": "object",
+          "additionalProperties": false,
+          "minProperties": 1,
+          "properties": {
+            "prompt_tokens": {
+              "$ref": "#/$defs/range"
+            },
+            "input_tokens": {
+              "$ref": "#/$defs/range"
+            },
+            "valid_from": {
+              "$ref": "defs.schema.json#/$defs/date"
+            },
+            "valid_until": {
+              "$ref": "defs.schema.json#/$defs/date"
+            },
+            "service_tier": {
+              "enum": [
+                "standard",
+                "batch",
+                "flex",
+                "priority",
+                "fast"
+              ]
+            },
+            "inference_region": {
+              "type": "string"
+            }
+          }
+        },
+        "input": {
+          "$ref": "defs.schema.json#/$defs/price"
+        },
+        "output": {
+          "$ref": "defs.schema.json#/$defs/price"
+        },
+        "cache_read": {
+          "$ref": "defs.schema.json#/$defs/price"
+        },
+        "cache_write": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "pattern": "^[0-9]+[mhd]$"
+          },
+          "additionalProperties": {
+            "$ref": "defs.schema.json#/$defs/price"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+id: openai/chatgpt-pro-200
+provider: openai
+name: ChatGPT Pro 200
+status: active
+limits_raw: Expanded; more usage than Pro 100
+models:
+  - model: openai/gpt-6-2-sol
+  - model: openai/gpt-6-astra
+  - model: openai/gpt-6-luna
+prices:
+  - market: US
+    period: monthly
+    amount: 200
+    currency: USD
+    tax_included: false
+    checked_on: 2026-12-09
+notes:
+  - Official price from the Pro tier table. Models per the plan comparison on chatgpt.com/pricing (latest Sol, Astra and Luna models listed for ChatGPT).

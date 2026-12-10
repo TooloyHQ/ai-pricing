@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TooloyHQ/ai-pricing/main/schema/model.schema.json",
+  "title": "Model (model-level facts, independent of who sells it)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "developer",
+    "name",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "defs.schema.json#/$defs/entityId"
+    },
+    "developer": {
+      "$ref": "defs.schema.json#/$defs/orgId"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "$ref": "defs.schema.json#/$defs/status"
+    },
+    "aliases": {
+      "description": "Other spellings used by providers or third-party datasets.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "context_tokens": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "checked_on": {
+      "$ref": "defs.schema.json#/$defs/checkedOn"
+    },
+    "notes": {
+      "$ref": "defs.schema.json#/$defs/notes"
+    }
+  }
+}

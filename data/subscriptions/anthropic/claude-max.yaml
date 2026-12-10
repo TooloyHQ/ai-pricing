@@ -1,0 +1,20 @@
+id: anthropic/claude-max
+provider: anthropic
+name: Claude Max
+status: active
+limits_raw: 5x Pro usage every 5 hours and every week
+models:
+  - model: anthropic/claude-opus-5-5
+  - model: anthropic/claude-sonnet-5-5
+  - model: anthropic/claude-haiku-5-5
+  - model: anthropic/claude-fable-5-2
+    limits_raw: Included, up to half your weekly limit; 5x Pro usage every 5 hours and every week
+prices:
+  - market: US
+    period: monthly
+    amount: 100
+    currency: USD
+    tax_included: false
+    checked_on: 2026-12-09
+notes:
+  - Official monthly-billing price and usage wording; the page lists Opus, Sonnet and Haiku, recorded as the current versions.

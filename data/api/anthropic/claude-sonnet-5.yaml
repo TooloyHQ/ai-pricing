@@ -1,0 +1,21 @@
+model: anthropic/claude-sonnet-5
+provider: anthropic
+status: active
+currency: USD
+unit: per_mtok
+caching: explicit
+cache_write_durations:
+  - 5m
+  - 1h
+tiers:
+  - id: standard
+    label: Standard
+    input: 2
+    output: 10
+    cache_read: 0.2
+    cache_write:
+      5m: 2.5
+      1h: 4
+checked_on: 2026-12-10
+notes:
+  - The official page says $2 / $10 is now the standard price and the planned increase will not occur.

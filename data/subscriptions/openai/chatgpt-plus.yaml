@@ -1,0 +1,18 @@
+id: openai/chatgpt-plus
+provider: openai
+name: ChatGPT Plus
+status: active
+limits_raw: Expanded messages and uploads; limits apply
+models:
+  - model: openai/gpt-6-2-sol
+  - model: openai/gpt-6-astra
+  - model: openai/gpt-6-luna
+prices:
+  - market: US
+    period: monthly
+    amount: 20
+    currency: USD
+    tax_included: false
+    checked_on: 2026-12-09
+notes:
+  - Official price "$20/month (billed monthly)". Models per the plan comparison on chatgpt.com/pricing (latest Sol, Astra and Luna models listed for ChatGPT).
