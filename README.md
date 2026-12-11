@@ -30,7 +30,7 @@ Field meanings and rules are in [CONVENTIONS.md](CONVENTIONS.md); JSON Schemas f
 raw/        append-only evidence (page snapshots, measurements, community reports)
 data/       the adopted values, one YAML file per record (edit these)
 schema/     JSON Schema for each record type
-scripts/    validate.mjs, build.mjs
+scripts/    validate.mjs, build.mjs, check.mjs (+ check/<organization>.mjs)
 dist/v1/    generated, do not edit
 ```
 
@@ -51,6 +51,18 @@ pnpm build      # validate, then regenerate dist/v1
 ```
 
 Change `data/`, set `checked_on` to the day you confirmed the value on the provider's page (`pricing_pages` in `data/organizations/`), then commit the rebuilt `dist/`. Sources are listed in [SOURCES.md](SOURCES.md).
+
+## Price checks
+
+```
+pnpm check-prices                  # compare data/ with the official pages, report only
+pnpm check-prices --write          # also write changed values (checked_on = today) and a snapshot to raw/snapshots/
+pnpm check-prices --org openai     # one organization
+```
+
+`scripts/check/<organization>.mjs` reads each organization's `pricing_pages` with plain HTTP requests: the Markdown version of the API docs pages (`<url>.md`), the static HTML of the subscription pages, and for ChatGPT plans the JSON price config that chatgpt.com/pricing loads in the browser (`/backend-anon/checkout_pricing_config/configs/US`, an undocumented endpoint; the page HTML has no amounts). It compares the prices this dataset tracks: API base and tier prices, and US monthly subscription prices. Models and plans on the pages that are not in `data/` are listed as "not tracked" and never added automatically.
+
+The [price-check workflow](.github/workflows/price-check.yml) runs daily. Changed prices open a pull request for review; a page that cannot be read or a tracked value that is no longer found fails the run. Behind a proxy, run with `NODE_USE_ENV_PROXY=1`.
 
 ## License
 

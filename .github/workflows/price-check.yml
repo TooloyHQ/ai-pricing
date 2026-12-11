@@ -1,0 +1,55 @@
+name: price-check
+
+# Daily check of data/ against the official pricing pages (scripts/check.mjs).
+# Changed prices are proposed in a pull request on branch `price-check`, never merged automatically.
+# The job fails when a page cannot be read or a tracked value is missing, so the failure notification is the alert.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: price-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.28.1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - id: check
+        continue-on-error: true
+        run: node scripts/check.mjs --write --report "$RUNNER_TEMP/report.md"
+      - name: Job summary
+        if: always()
+        run: cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY" || true
+      # Pull requests opened with GITHUB_TOKEN do not trigger other workflows, so validate and rebuild dist/ here.
+      - id: build
+        continue-on-error: true
+        run: pnpm build
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: price-check
+          delete-branch: true
+          add-paths: |
+            data
+            raw
+            dist
+          commit-message: "data: update prices from official pages"
+          title: "Price check: official prices changed"
+          body-path: ${{ runner.temp }}/report.md
+      - name: Fail on problems
+        if: steps.check.outcome == 'failure' || steps.build.outcome == 'failure'
+        run: |
+          echo "check: ${{ steps.check.outcome }}, build: ${{ steps.build.outcome }}; see the job summary"
+          exit 1

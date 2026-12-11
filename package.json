@@ -10,7 +10,8 @@
   },
   "scripts": {
     "validate": "node scripts/validate.mjs",
-    "build": "node scripts/validate.mjs && node scripts/build.mjs"
+    "build": "node scripts/validate.mjs && node scripts/build.mjs",
+    "check-prices": "node scripts/check.mjs"
   },
   "devDependencies": {
     "ajv": "8.20.0",

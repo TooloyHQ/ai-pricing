@@ -57,6 +57,6 @@ Values are rounded to 8 significant digits. Recompute from the raw fields if you
 
 ## Changing data
 
-1. Edit `data/`, update `checked_on`. If a provider moves its pricing page, change `pricing_pages` in `data/organizations/`.
+1. Edit `data/`, update `checked_on`. `pnpm check-prices` compares the tracked prices with the official pages; its `--write` mode and the daily price-check pull requests do this step for changed values. If a provider moves its pricing page, change `pricing_pages` in `data/organizations/`.
 2. `pnpm validate`, then `pnpm build` and commit `dist/` with the change.
 3. Note user-visible changes in `CHANGELOG.md`.
