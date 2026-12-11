@@ -27,18 +27,18 @@
       "records": 22
     },
     "usage.json": {
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "bytes": 3,
-      "records": 0
+      "sha256": "9495669afb1e33607ea6ffab2344f815f57a087b380fc86fbffe0db28b123e86",
+      "bytes": 2446,
+      "records": 4
     },
     "offers.json": {
-      "sha256": "8d9ac032a54bad70ea4885f577f03306d5e082d875371115127deeb9c3313057",
-      "bytes": 43119,
+      "sha256": "89c10cbdfdb76eb5e949c20bed983ebfec4dfa4017d59fbfa5810dff62a11f59",
+      "bytes": 43226,
       "records": 54
     },
     "offers.csv": {
-      "sha256": "b6334d5537e8dca8685d0385c087f3d3bb6cb467c61f66466a63f8e1b99870de",
-      "bytes": 11058,
+      "sha256": "20a25e0a28d610b80b1666d46a3c67bd5aec838ede19753bca94211574c84e1e",
+      "bytes": 11159,
       "records": 54
     }
   }

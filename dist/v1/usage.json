@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "subscription": "anthropic/claude-max",
+    "estimates": [
+      {
+        "model": "anthropic/claude-opus-5-5",
+        "monthly_tokens": 12300000000,
+        "confidence": "low",
+        "method": "official_multiplier",
+        "evidence": [
+          "raw/evidence/claude-pro/opus-5-5-weekly-2026-11-24.yaml"
+        ],
+        "checked_on": "2026-12-11",
+        "notes": [
+          "Claude Pro x Opus 5.5 estimate (2.46B) x 5, from the official \"5x Pro usage every 5 hours and every week\"."
+        ]
+      }
+    ]
+  },
+  {
+    "subscription": "anthropic/claude-pro",
+    "estimates": [
+      {
+        "model": "anthropic/claude-opus-5-5",
+        "monthly_tokens": 2460000000,
+        "confidence": "low",
+        "method": "measured",
+        "measured_to": "2026-11-24",
+        "evidence": [
+          "raw/evidence/claude-pro/opus-5-5-weekly-2026-11-24.yaml"
+        ],
+        "checked_on": "2026-12-11",
+        "notes": [
+          "615M tokens per weekly limit x 4. Single source without token breakdown or published method."
+        ]
+      }
+    ]
+  },
+  {
+    "subscription": "anthropic/claude-ultra",
+    "estimates": [
+      {
+        "model": "anthropic/claude-opus-5-5",
+        "monthly_tokens": 24600000000,
+        "confidence": "low",
+        "method": "official_multiplier",
+        "evidence": [
+          "raw/evidence/claude-pro/opus-5-5-weekly-2026-11-24.yaml"
+        ],
+        "checked_on": "2026-12-11",
+        "notes": [
+          "Claude Pro x Opus 5.5 estimate (2.46B) x 10, from the official \"10x Pro usage every week\"; no 5-hour limit."
+        ]
+      }
+    ]
+  },
+  {
+    "subscription": "openai/chatgpt-pro-200",
+    "estimates": [
+      {
+        "model": "openai/gpt-6-astra",
+        "monthly_tokens": 3487000000,
+        "confidence": "low",
+        "method": "measured",
+        "measured_from": "2026-09-04",
+        "measured_to": "2026-10-09",
+        "evidence": [
+          "raw/evidence/chatgpt-pro-200/astra-weekly-observatory-2026-12-10.yaml",
+          "raw/evidence/chatgpt-pro-200/astra-weekly-v2ex-2026-09-11.yaml"
+        ],
+        "checked_on": "2026-12-11",
+        "notes": [
+          "Weighted by weekly-limit points: (5,234.9M + 605.1M) / (595 + 75) points = 8.72M per point, x 100 = 871.6M per week, x 4.",
+          "Measured on the $200 plan before the November 2026 Pro tier changes; low until re-measured on the current plan."
+        ]
+      }
+    ]
+  }
+]

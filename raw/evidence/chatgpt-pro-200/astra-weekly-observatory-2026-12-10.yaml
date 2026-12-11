@@ -1,0 +1,16 @@
+url: https://codex-quota.manetli.com/api/public-stats
+author: Codex Quota Observatory (anonymous operator)
+published_on: 2026-12-10
+license: none stated
+subscription: openai/chatgpt-pro-200
+model: openai/gpt-6-astra
+window: weekly
+share_used: 5.95
+tokens:
+  total: 5234885645
+summary: >-
+  Public telemetry of one anonymous Pro 20x ($200) account, snapshot with data through 2026-12-10. The GPT-6 Astra
+  daily series (capacity.modelSeries, 14 days from 2026-09-04 to 2026-10-09, Astra 100% of each day, cache reads
+  about 97%) reports raw context tokens per weekly-limit point and the points observed each day. Summing
+  points x tokens per point gives 5.235B tokens over 595 points (8.80M per point). Raw context counts tokens sent
+  as context; output is not broken out.
