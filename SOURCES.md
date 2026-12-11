@@ -10,6 +10,7 @@
 | OpenAI | API prices | https://developers.openai.com/api/docs/pricing |
 | Google | Google AI Plus / Pro / Ultra (US) | https://gemini.google/us/subscriptions/ |
 | Google | Gemini API prices | https://aistudio.google.com/docs/pricing |
+| DeepSeek | API prices (USD; the Chinese page lists CNY prices) | https://api-docs.deepseek.com/quick_start/pricing |
 
 These pages are `pricing_pages` in `data/organizations/`; each record's `checked_on` says when its values were last confirmed there.
 

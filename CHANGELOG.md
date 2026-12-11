@@ -1,15 +1,13 @@
 # Changelog
 
-Releases use semantic version tags `vMAJOR.MINOR.PATCH`:
-
-- **MAJOR**: a breaking change to the published shape. It moves to a new path (`dist/v2`) and matches the path's number.
-- **MINOR**: new fields or files, or new coverage (a provider, market or billing period).
-- **PATCH**: data updates within the current coverage: changed prices or wording, added or retired models and plans, new usage estimates.
-
-Before `v1.0.0` the `dist/v1` shape may still change; such a change bumps MINOR (`v0.1.0`) and is listed here. From `v1.0.0` on the rules above apply.
+Releases use semantic version tags `vMAJOR.MINOR.PATCH`. What bumps which number is defined in [CONVENTIONS.md](CONVENTIONS.md#versioning): before `v1.0.0`, only a breaking change to `dist/v1` bumps MINOR; new data, coverage and optional fields are PATCH releases.
 
 ## Unreleased
 
+## v0.0.2 (2026-12-11)
+
+- New organization: DeepSeek, API only (no subscriptions). DeepSeek V4.1 Flash and DeepSeek V4 Pro, USD prices from the English pricing page, with a daily price check.
+- API prices: optional `peak_hours` and the tier condition `when.hours` (`peak` / `off_peak`) for time-of-day rates. The peak tier is the base tier.
 - First usage estimates, all `low`: Claude Pro, Max and Ultra × Claude Opus 5.5 (Pro measured, Max and Ultra by the official multipliers), ChatGPT Pro 200 × GPT-6 Astra. Evidence in `raw/evidence/`.
 
 ## v0.0.1 (2026-12-10)

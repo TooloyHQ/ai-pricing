@@ -1,0 +1,11 @@
+id: deepseek/deepseek-v4-1-flash
+developer: deepseek
+name: DeepSeek V4.1 Flash
+status: active
+aliases:
+  - deepseek-flash
+  - DeepSeek-V4.1-Flash-1017
+context_tokens: 1000000
+checked_on: 2026-12-11
+notes:
+  - API model name deepseek-flash. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are served by this model.

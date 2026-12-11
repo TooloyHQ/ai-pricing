@@ -234,6 +234,120 @@
     "checked_on": "2026-12-10"
   },
   {
+    "model": "deepseek/deepseek-v4-1-flash",
+    "provider": "deepseek",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "peak_hours": {
+      "timezone": "Asia/Shanghai",
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "windows": [
+        {
+          "from": "09:00",
+          "to": "12:00"
+        },
+        {
+          "from": "14:00",
+          "to": "18:00"
+        }
+      ],
+      "excludes": "Chinese public holidays"
+    },
+    "tiers": [
+      {
+        "id": "peak",
+        "label": "Peak",
+        "note": "Weekdays 09:00-12:00 and 14:00-18:00 Beijing time",
+        "when": {
+          "hours": "peak"
+        },
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
+      },
+      {
+        "id": "off-peak",
+        "label": "Off-peak",
+        "note": "All other hours, weekends and Chinese public holidays",
+        "when": {
+          "hours": "off_peak"
+        },
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.003
+      }
+    ],
+    "checked_on": "2026-12-11",
+    "notes": [
+      "USD prices from the English pricing page. The Chinese page lists separate CNY prices, not a currency conversion."
+    ]
+  },
+  {
+    "model": "deepseek/deepseek-v4-pro",
+    "provider": "deepseek",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "peak_hours": {
+      "timezone": "Asia/Shanghai",
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "windows": [
+        {
+          "from": "09:00",
+          "to": "12:00"
+        },
+        {
+          "from": "14:00",
+          "to": "18:00"
+        }
+      ],
+      "excludes": "Chinese public holidays"
+    },
+    "tiers": [
+      {
+        "id": "peak",
+        "label": "Peak",
+        "note": "Weekdays 09:00-12:00 and 14:00-18:00 Beijing time",
+        "when": {
+          "hours": "peak"
+        },
+        "input": 1.32,
+        "output": 3.96,
+        "cache_read": 0.044
+      },
+      {
+        "id": "off-peak",
+        "label": "Off-peak",
+        "note": "All other hours, weekends and Chinese public holidays",
+        "when": {
+          "hours": "off_peak"
+        },
+        "input": 0.66,
+        "output": 1.98,
+        "cache_read": 0.022
+      }
+    ],
+    "checked_on": "2026-12-11",
+    "notes": [
+      "USD prices from the English pricing page. The Chinese page lists separate CNY prices, not a currency conversion."
+    ]
+  },
+  {
     "model": "google/gemini-3-8-flash",
     "provider": "google",
     "status": "active",

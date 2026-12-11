@@ -3,15 +3,15 @@
 An open dataset of AI subscription plans and pay-as-you-go API prices, with each provider's official pricing pages and a check date on every value.
 
 - **Subscriptions**: price per market, included models and the provider's usage-limit wording. Estimates of monthly tokens are a separate layer, each computed from evidence kept in `raw/evidence/`.
-- **API**: base price per 1M tokens plus structured tiers (long context, cache write durations, dated rates, service tiers).
-- **Coverage**: Anthropic, OpenAI and Google; US monthly subscription prices. See [CHANGELOG.md](CHANGELOG.md).
+- **API**: base price per 1M tokens plus structured tiers (long context, cache write durations, dated rates, service tiers, peak and off-peak hours).
+- **Coverage**: Anthropic, OpenAI and Google (subscriptions and API), DeepSeek (API); US monthly subscription prices. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Use the data
 
 Read the generated files in [`dist/v1/`](dist/v1/), pinned to a release tag (`vX.Y.Z`, see [CHANGELOG.md](CHANGELOG.md)):
 
 ```
-https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.1/dist/v1/offers.json
+https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.2/dist/v1/offers.json
 ```
 
 Releases before `v1.0.0` may still change the shape of `dist/v1`; pin an exact tag.

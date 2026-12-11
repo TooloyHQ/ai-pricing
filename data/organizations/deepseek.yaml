@@ -1,0 +1,7 @@
+id: deepseek
+name: DeepSeek
+website: https://www.deepseek.com
+pricing_pages:
+  api:
+    url: https://api-docs.deepseek.com/quick_start/pricing
+    label: DeepSeek API pricing

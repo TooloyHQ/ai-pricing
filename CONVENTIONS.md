@@ -24,6 +24,7 @@
   - `valid_from` / `valid_until`: dated rates. A base tier past `valid_until` fails validation.
   - `service_tier`: `batch`, `flex`, `priority`, `fast`.
   - `inference_region`: where inference runs (data-residency surcharges). Not the same as a subscription's `market`.
+  - `hours`: `peak` or `off_peak`. The file's `peak_hours` says when peak rates apply (`timezone` as IANA name, `days`, `windows` of `from`/`to` clock times, `excludes` in the provider's words); `off_peak` is every other hour. The peak tier is the base tier.
   - `cache_write` maps each duration in `cache_write_durations` (e.g. `5m`, `1h`) to a price.
   - `caching`: `explicit` (writes billed whenever caching is used), `implicit` (no write price), `implicit_with_optional_writes` (automatic caching plus opt-in paid writes), `none`.
 - **usage**: estimated monthly tokens of a subscription × model, i.e. how many tokens the provider's usage limits let you use in a month. Never official. Each estimate has `confidence`, `method` (`measured`, `derived` from another model or tier, `official_multiplier`), the measurement window and `evidence`: the `raw/evidence/` files it is computed from.
@@ -54,6 +55,40 @@ Only evidence from its original source counts: a figure is cited from the person
 - Subscriptions: monthly price ÷ estimated monthly tokens × 1M, only where a usage estimate exists.
 
 Values are rounded to 8 significant digits. Recompute from the raw fields if you need another workload.
+
+## Currencies
+
+Prices are recorded in the currency of the page in `pricing_pages`, never converted. A provider that publishes separate price lists per currency (e.g. a USD page and a CNY page) is recorded from the page in `pricing_pages`; say in `notes` that the other list exists. A subscription sold only in another market gets its own `prices[]` entry with that `market` and `currency`.
+
+## Adding an organization
+
+1. `data/organizations/<id>.yaml`: `id`, `name`, `website`, and `pricing_pages` with `subscriptions` and/or `api` (`url`, `label`). Leave out a kind the provider does not sell. Prefer a page that is readable without a browser (static HTML or a Markdown version of a docs page): the price check reads it with plain HTTP.
+2. `data/models/<id>/<slug>.yaml` per model: `name`, `status`, `context_tokens`, `checked_on`. Slugs name the model version, not a moving API alias: put API model names and dated version strings in `aliases`.
+3. `data/api/<id>/<slug>.yaml` per model sold through the API: `caching` and `tiers`, base tier first. Express peak / off-peak, limited-time and context-length prices as tiers with `when` conditions; if a price depends on something no condition covers, add the condition to `schema/api.schema.json` and this file first.
+4. `data/subscriptions/<id>/<slug>.yaml` per plan, if any: included `models`, `limits_raw` in the provider's words, `prices[]` per market and period.
+5. Usage estimates only with evidence that meets [Usage estimates](#usage-estimates); otherwise none.
+6. `scripts/check/<id>.mjs` (optional, recommended): parse each page in `pricing_pages` and return facts for every tracked value, following the existing checks. Report entries on the page that `data/` does not track as `untracked`, and fail (throw) when the page no longer has the shape the parser expects. Without a check, the organization's values are only confirmed by hand (`checked_on`).
+7. Add the pages to `SOURCES.md` and the coverage line in `README.md`, then `pnpm validate`, `pnpm build`, `pnpm check-prices --org <id>`, and a `CHANGELOG.md` entry (a new organization is a PATCH release before `v1.0.0`, see [Versioning](#versioning)).
+
+## Versioning
+
+Releases are git tags `vMAJOR.MINOR.PATCH` on a commit whose `dist/` was built from its `data/`. A tag is never moved or reused; each has a `## vX.Y.Z (YYYY-MM-DD)` section in `CHANGELOG.md`, which is moved there from `## Unreleased` in the release commit.
+
+What a change is:
+
+- **Breaking**: a field or file of `dist/` is removed or renamed, a field changes type, unit or meaning, or a value's rounding or a workload's definition changes under the same name.
+- **Additive**: a new optional field, file, enum value or `when` condition. Consumers ignore fields they do not know, and treat a tier whose `when` has a condition they do not know as not applying.
+- **Data**: values change within the current fields: prices, wording, `checked_on`, added or retired models, plans and organizations, new usage estimates.
+
+How it bumps the version:
+
+| Change | Before `v1.0.0` | From `v1.0.0` |
+| --- | --- | --- |
+| Breaking | MINOR (`v0.1.0`), in `dist/v1` | MAJOR, published at a new path `dist/v<MAJOR>` |
+| Additive | PATCH | MINOR |
+| Data | PATCH | PATCH |
+
+A release takes the highest bump of the changes it contains. Release after merging a price change or other data consumers should act on; batch smaller changes. `v1.0.0` is cut once the `dist/v1` shape is considered stable.
 
 ## Changing data
 

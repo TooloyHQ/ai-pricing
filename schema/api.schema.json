@@ -49,6 +49,9 @@
         "pattern": "^[0-9]+[mhd]$"
       }
     },
+    "peak_hours": {
+      "$ref": "#/$defs/peakHours"
+    },
     "tiers": {
       "description": "The first tier is the base (standard service, shortest context, current) price.",
       "type": "array",
@@ -129,6 +132,13 @@
             },
             "inference_region": {
               "type": "string"
+            },
+            "hours": {
+              "description": "peak: inside peak_hours; off_peak: every other hour.",
+              "enum": [
+                "peak",
+                "off_peak"
+              ]
             }
           }
         },
@@ -152,6 +162,68 @@
           }
         }
       }
+    },
+    "peakHours": {
+      "description": "When the provider's peak rates apply. Tiers with when.hours peak apply inside these windows, off_peak everywhere else.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "timezone",
+        "days",
+        "windows"
+      ],
+      "properties": {
+        "timezone": {
+          "description": "IANA time zone the windows are stated in, e.g. Asia/Shanghai.",
+          "type": "string",
+          "minLength": 1
+        },
+        "days": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ]
+          }
+        },
+        "windows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "from",
+              "to"
+            ],
+            "properties": {
+              "from": {
+                "$ref": "#/$defs/clock"
+              },
+              "to": {
+                "$ref": "#/$defs/clock"
+              }
+            }
+          }
+        },
+        "excludes": {
+          "description": "Days that are off-peak in full, in the provider's words, e.g. Chinese public holidays.",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "clock": {
+      "type": "string",
+      "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
     }
   }
 }

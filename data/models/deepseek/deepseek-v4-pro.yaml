@@ -1,0 +1,9 @@
+id: deepseek/deepseek-v4-pro
+developer: deepseek
+name: DeepSeek V4 Pro
+status: active
+aliases:
+  - deepseek-v4-pro
+  - DeepSeek-V4-Pro-0813
+context_tokens: 1000000
+checked_on: 2026-12-11
