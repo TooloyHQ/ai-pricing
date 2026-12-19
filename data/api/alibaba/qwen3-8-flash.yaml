@@ -1,0 +1,14 @@
+model: alibaba/qwen3-8-flash
+provider: alibaba
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit_with_optional_writes
+tiers:
+  - id: standard
+    label: Standard
+    input: 0.15
+    output: 0.47
+checked_on: 2026-12-19
+notes:
+  - Singapore endpoint, International deployment. Model-specific implicit cache rates are available only in the console.

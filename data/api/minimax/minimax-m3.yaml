@@ -1,0 +1,44 @@
+model: minimax/minimax-m3
+provider: minimax
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: standard
+    label: Standard
+    when:
+      input_tokens:
+        lte: 512000
+    input: 0.3
+    output: 1.2
+    cache_read: 0.06
+  - id: long
+    label: Long context
+    when:
+      input_tokens:
+        gt: 512000
+    input: 0.6
+    output: 2.4
+    cache_read: 0.12
+  - id: priority
+    label: Priority
+    when:
+      service_tier: priority
+      input_tokens:
+        lte: 512000
+    input: 0.45
+    output: 1.8
+    cache_read: 0.09
+  - id: priority-long
+    label: Priority, long context
+    when:
+      service_tier: priority
+      input_tokens:
+        gt: 512000
+    input: 0.9
+    output: 3.6
+    cache_read: 0.18
+checked_on: 2026-12-19
+notes:
+  - Includes the permanent 50% discount. The published 512k cutoff is interpreted as 512,000 input tokens.

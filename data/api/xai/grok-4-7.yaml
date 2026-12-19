@@ -1,0 +1,26 @@
+model: xai/grok-4-7
+provider: xai
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: short-context
+    label: Short context
+    note: "< 200K prompt tokens"
+    when:
+      prompt_tokens:
+        lte: 199999
+    input: 2
+    output: 6
+    cache_read: 0.5
+  - id: long-context
+    label: Long context
+    note: "≥ 200K prompt tokens"
+    when:
+      prompt_tokens:
+        gt: 199999
+    input: 4
+    output: 12
+    cache_read: 1
+checked_on: 2026-12-19

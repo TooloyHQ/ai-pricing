@@ -28,6 +28,6 @@ tiers:
     input: 0.15
     output: 0.6
     cache_read: 0.003
-checked_on: 2026-12-11
+checked_on: 2026-12-19
 notes:
   - USD prices from the English pricing page. The Chinese page lists separate CNY prices, not a currency conversion.

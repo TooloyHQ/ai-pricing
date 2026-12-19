@@ -1,0 +1,16 @@
+id: moonshot/kimi-max
+provider: moonshot
+name: Kimi Max
+status: active
+limits_raw: 14x Agent credits
+models:
+  - model: moonshot/kimi-k3
+  - model: moonshot/kimi-k3-1-pro
+prices:
+  - market: CN
+    period: monthly
+    amount: 699
+    currency: CNY
+    checked_on: 2026-12-19
+notes:
+  - Kimi Code includes the 1M context option and K3.1 Pro Highspeed.

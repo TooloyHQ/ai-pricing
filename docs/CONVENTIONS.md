@@ -18,7 +18,7 @@
 
 - **organizations**: developers and sellers share one list (`developer` on models, `provider` on subscriptions and API prices).
 - **models**: model-level facts only (context window, status). No prices.
-- **subscriptions**: a subscription plan with the models it includes, the provider's own usage wording (`limits_raw`, per model when it differs) and `prices[]` per `market` (ISO 3166-1 country where it is bought) and `period` (`monthly` | `annual`). Prices stay in the original currency (`currency`, ISO 4217) and say whether tax is included. The first release covers `US` + `monthly` only.
+- **subscriptions**: a subscription plan with the models it includes, the provider's own usage wording (`limits_raw`, per model when it differs) and `prices[]` per `market` (ISO 3166-1 country where it is bought) and `period` (`monthly` | `annual`). Prices stay in the original currency (`currency`, ISO 4217) and include tax treatment when published. Monthly amounts are regular list prices. Exclude temporary discounts and annual equivalents. Credits shared across models apply once per subscription, even when several offer rows display them.
 - **api**: one model at one provider. All prices are per 1M tokens in `currency`. `tiers[0]` is the base price: standard service, shortest context, valid today. Other tiers carry `when` conditions:
   - `prompt_tokens` / `input_tokens`: `{ gt, lte }` token ranges (whole request billed at the tier).
   - `valid_from` / `valid_until`: dated rates. A base tier past `valid_until` fails validation.
@@ -42,7 +42,7 @@ Only evidence from its original source counts: a figure is cited from the person
 
 ## Sources and dates
 
-- Each organization lists its official pages once in `pricing_pages` (`subscriptions`, `api`: `{ url, label }`). Subscription prices and API prices are read from their provider's page; model facts (context window) from the developer's API page. Records do not repeat URLs.
+- Each organization lists its official pages once in `pricing_pages` (`subscriptions`, `api`: `{ url, label }`). Subscription prices and API prices are read from their provider's page; model facts from the developer documentation. For deployment-specific models, record the serving limit and identify the host in model notes. Records do not repeat URLs.
 - Each value group carries `checked_on`: the date someone last confirmed it on that page, not the date it changed. `dist/v1/offers.json` resolves the page into each row's `source_url`.
 - Dates are `YYYY-MM-DD` strings (YAML 1.2; consumers should read `dist/` JSON).
 - Status: `active`, `deprecated`, `retired`. Records are never deleted.
@@ -58,7 +58,7 @@ Values are rounded to 8 significant digits. Recompute from the raw fields if you
 
 ## Currencies
 
-Prices are recorded in the currency of the page in `pricing_pages`, never converted. A provider that publishes separate price lists per currency (e.g. a USD page and a CNY page) is recorded from the page in `pricing_pages`; say in `notes` that the other list exists. A subscription sold only in another market gets its own `prices[]` entry with that `market` and `currency`.
+Prices are recorded in the currency of the page in `pricing_pages`, never converted. A provider that publishes separate price lists per currency (e.g. a USD page and a CNY page) is recorded from the page in `pricing_pages`; say in `notes` that the other list exists. Subscription coverage is US monthly billing in USD. Use the published US amount and corresponding benefits. Keep other markets outside the published dataset.
 
 ## Adding an organization
 
@@ -68,7 +68,7 @@ Prices are recorded in the currency of the page in `pricing_pages`, never conver
 4. `data/subscriptions/<id>/<slug>.yaml` per plan, if any: included `models`, `limits_raw` in the provider's words, `prices[]` per market and period.
 5. Usage estimates only with evidence that meets [Usage estimates](#usage-estimates); otherwise none.
 6. `scripts/check/<id>.mjs` (optional, recommended): parse each page in `pricing_pages` and return facts for every tracked value, following the existing checks. Report entries on the page that `data/` does not track as `untracked`, and fail (throw) when the page no longer has the shape the parser expects. Without a check, the organization's values are only confirmed by hand (`checked_on`).
-7. Add the pages to `SOURCES.md` and the coverage line in `README.md`, then `pnpm validate`, `pnpm build`, `pnpm check-prices --org <id>`, and a `CHANGELOG.md` entry (a new organization is a PATCH release before `v1.0.0`, see [Versioning](#versioning)).
+7. Add the pages to [the sources list](SOURCES.md) and update coverage in the [English README](../README.md) and [Chinese README](../README.zh-CN.md), then `pnpm validate`, `pnpm build`, `pnpm check-prices --org <id>`, and a `CHANGELOG.md` entry (a new organization is a PATCH release before `v1.0.0`, see [Versioning](#versioning)).
 
 ## Versioning
 

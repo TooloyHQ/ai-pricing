@@ -1,0 +1,7 @@
+id: alibaba
+name: Alibaba Cloud
+website: https://www.alibabacloud.com
+pricing_pages:
+  api:
+    url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
+    label: Model Studio API pricing (Singapore, International deployment)

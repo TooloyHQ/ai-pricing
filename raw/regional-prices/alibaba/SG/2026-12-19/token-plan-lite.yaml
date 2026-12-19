@@ -1,0 +1,23 @@
+id: alibaba/token-plan-lite
+provider: alibaba
+name: Token Plan Lite
+status: active
+limits_raw: 20,000 Credits
+models:
+  - model: alibaba/qwen4-max
+  - model: alibaba/qwen3-8-max
+  - model: alibaba/qwen3-8-flash
+  - model: alibaba/qwen3-7-plus
+  - model: deepseek/deepseek-v4-1-flash
+  - model: deepseek/deepseek-v4-pro
+  - model: zai/glm-5-4
+  - model: zai/glm-5-3
+  - model: zai/glm-5-2
+prices:
+  - market: SG
+    period: monthly
+    amount: 6
+    currency: USD
+    checked_on: 2026-12-19
+notes:
+  - Personal Edition, Singapore deployment. Regular price excluding new-user discounts. Credits are shared across models.

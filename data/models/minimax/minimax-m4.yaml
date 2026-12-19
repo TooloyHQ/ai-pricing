@@ -1,0 +1,8 @@
+id: minimax/minimax-m4
+developer: minimax
+name: MiniMax M4
+status: active
+aliases:
+  - MiniMax-M4
+context_tokens: 1000000
+checked_on: 2026-12-19

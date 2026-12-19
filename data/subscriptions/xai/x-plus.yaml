@@ -1,0 +1,17 @@
+id: xai/x-plus
+provider: xai
+name: The X Subscription Plus
+status: active
+limits_raw: Base
+models:
+  - model: xai/grok-4-7
+prices:
+  - market: US
+    period: monthly
+    amount: 8
+    currency: USD
+    tax_included: false
+    checked_on: 2026-12-19
+notes:
+  - Grok 4.7 access via Grok Build. Included usage is shared across the plan.
+  - Plus is limited to medium effort without Fast mode.

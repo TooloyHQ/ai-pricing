@@ -1,0 +1,6 @@
+id: openai/gpt-6-3-astra
+developer: openai
+name: GPT-6.3 Astra
+status: active
+context_tokens: 1050000
+checked_on: 2026-12-19

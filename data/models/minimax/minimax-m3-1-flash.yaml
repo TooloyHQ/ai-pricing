@@ -1,0 +1,8 @@
+id: minimax/minimax-m3-1-flash
+developer: minimax
+name: MiniMax M3.1 Flash
+status: active
+aliases:
+  - MiniMax-M3.1-Flash
+context_tokens: 1000000
+checked_on: 2026-12-19

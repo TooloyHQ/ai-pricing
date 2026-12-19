@@ -4,6 +4,9 @@ name: ChatGPT Pro 500
 status: active
 limits_raw: Expanded; highest included usage of the Pro plans
 models:
+  - model: openai/gpt-6-3-astra
+  - model: openai/gpt-6-2-astra
+  - model: openai/gpt-6-1-terra
   - model: openai/gpt-6-2-sol
   - model: openai/gpt-6-astra
   - model: openai/gpt-6-luna
@@ -13,6 +16,6 @@ prices:
     amount: 500
     currency: USD
     tax_included: false
-    checked_on: 2026-12-09
+    checked_on: 2026-12-19
 notes:
-  - Official price from the Pro tier table. Models per the plan comparison on chatgpt.com/pricing (latest Sol, Astra and Luna models listed for ChatGPT).
+  - Official price from the Pro tier table. Models per the plan comparison on chatgpt.com/pricing (selected GPT-6 models).

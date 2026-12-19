@@ -1,0 +1,15 @@
+model: zai/glm-5-4
+provider: zai
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: standard
+    label: Standard
+    input: 1.4
+    output: 4.4
+    cache_read: 0.26
+checked_on: 2026-12-19
+notes:
+  - Cached input storage is temporarily free.

@@ -1,0 +1,26 @@
+model: meta/muse-ember-1-0
+provider: meta
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: short
+    label: Short context
+    when:
+      prompt_tokens:
+        lte: 200000
+    input: 0.1
+    output: 0.5
+    cache_read: 0.004
+  - id: long
+    label: Long context
+    when:
+      prompt_tokens:
+        gt: 200000
+    input: 0.3
+    output: 1.5
+    cache_read: 0.012
+checked_on: 2026-12-19
+notes:
+  - Meta labels the ranges <200k and >200k. Exactly 200k is assigned to the shorter tier.

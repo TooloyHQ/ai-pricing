@@ -1,0 +1,7 @@
+id: cloudflare
+name: Cloudflare
+website: https://www.cloudflare.com
+pricing_pages:
+  api:
+    url: https://developers.cloudflare.com/workers-ai/platform/pricing/
+    label: Workers AI pricing

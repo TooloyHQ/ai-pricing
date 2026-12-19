@@ -1,0 +1,17 @@
+id: minimax/minimax-m-plan-scale
+provider: minimax
+name: MiniMax M Plan Scale
+status: active
+limits_raw: 11.5× Go usage
+models:
+  - model: minimax/minimax-m4
+  - model: minimax/minimax-m3-1-flash
+  - model: deepseek/deepseek-v4-1-flash
+prices:
+  - market: US
+    period: monthly
+    amount: 200
+    currency: USD
+    checked_on: 2026-12-19
+notes:
+  - Shared M Plan quota. No 5-hour limit on M4 and DeepSeek V4.1 Flash.

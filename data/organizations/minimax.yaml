@@ -1,0 +1,10 @@
+id: minimax
+name: MiniMax
+website: https://www.minimax.io
+pricing_pages:
+  api:
+    url: https://platform.minimax.io/docs/pricing/overview
+    label: MiniMax API pricing
+  subscriptions:
+    url: https://www.minimax.io/m-plan
+    label: MiniMax M Plan

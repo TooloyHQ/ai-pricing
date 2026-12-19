@@ -57,6 +57,7 @@ for (const { file, key, doc } of data.subscriptions) {
   }
   const prices = new Set();
   for (const p of doc.prices) {
+    if (p.market !== "US" || p.currency !== "USD") fail(file, "published subscriptions require US prices in USD");
     const k = `${p.market}/${p.period}`;
     if (prices.has(k)) fail(file, `duplicate price ${k}`);
     prices.add(k);

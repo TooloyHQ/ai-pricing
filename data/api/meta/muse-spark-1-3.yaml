@@ -1,0 +1,13 @@
+model: meta/muse-spark-1-3
+provider: meta
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: standard
+    label: Standard
+    input: 1.25
+    output: 4.25
+    cache_read: 0.15
+checked_on: 2026-12-19

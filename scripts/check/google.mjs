@@ -7,17 +7,12 @@ const FIELDS = [
   [/^Context caching price/, "cache_read"],
 ];
 
-/** Rows of a Markdoc {% table %}: rows split by "---", cells are "* " items with continuation lines. */
-function markdocRows(block) {
-  return block.split(/\n\s*---\s*\n/).map((chunk) => {
-    const cells = [];
-    for (const line of chunk.split("\n")) {
-      const item = /^\s*\* (.*)$/.exec(line);
-      if (item) cells.push(item[1]);
-      else if (line.trim() && cells.length) cells[cells.length - 1] += `\n${line.trim()}`;
-    }
-    return cells;
-  });
+/** The Markdown page embeds HTML tables. Keep line breaks between dated prices. */
+function standardRows(body) {
+  const table = /^Standard\s*<table>([\s\S]*?)<\/table>/m.exec(body)?.[1] ?? "";
+  return [...table.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map((row) =>
+    [...row[1].matchAll(/<t[hd]>([\s\S]*?)<\/t[hd]>/g)].map((cell) => cell[1].trim()),
+  );
 }
 
 /** Paid-tier cell → [{ value, valid_until?, valid_from? }]; storage prices ("per hour") are skipped. */
@@ -53,7 +48,7 @@ export default [
     kind: "api",
     fetchUrl: (url) => `${url.replace(/\/$/, "")}.md`,
     parse(md, data) {
-      const sections = [...md.matchAll(/^## (.+?)\s+\{% id="([^"]+)" %\}/gm)];
+      const sections = [...md.matchAll(/^## (.+?)\s+\{#([^}]+)\}/gm)];
       if (!sections.length) throw new Error("model sections not found");
       const facts = [];
       const untracked = [];
@@ -64,9 +59,8 @@ export default [
           return;
         }
         const body = md.slice(m.index, sections[i + 1]?.index ?? md.length);
-        const tab = /\{% tab title="Standard" %\}([\s\S]*?)\{% \/tab %\}/.exec(body)?.[1] ?? body;
         const values = {}; // tierIndex → { input, output, cache_read }
-        for (const cells of markdocRows(tab)) {
+        for (const cells of standardRows(body)) {
           const field = FIELDS.find(([re]) => re.test(cells[0] ?? ""))?.[1];
           if (!field || cells.length < 3) continue;
           for (const v of paidValues(cells[2])) {

@@ -38,7 +38,7 @@ function tracked(org, kind) {
   const out = [];
   if (kind === "subscriptions") {
     for (const { file, doc } of data.subscriptions.filter((e) => e.doc.provider === org)) {
-      doc.prices.forEach((p, i) => p.market === "US" && p.period === "monthly" && out.push({ file, path: ["prices", i, "amount"] }));
+      doc.prices.forEach((p, i) => p.period === "monthly" && out.push({ file, path: ["prices", i, "amount"] }));
     }
   } else {
     for (const { file, doc } of data.api.filter((e) => e.doc.provider === org)) {

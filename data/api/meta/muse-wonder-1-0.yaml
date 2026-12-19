@@ -1,0 +1,13 @@
+model: meta/muse-wonder-1-0
+provider: meta
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: standard
+    label: Standard
+    input: 4
+    output: 20
+    cache_read: 0.2
+checked_on: 2026-12-19

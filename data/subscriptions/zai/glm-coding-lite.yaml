@@ -1,0 +1,17 @@
+id: zai/glm-coding-lite
+provider: zai
+name: GLM Coding Lite
+status: active
+limits_raw: "5-Hour Credits: 2,000 / Weekly Credits: 10,000"
+models:
+  - model: zai/glm-5-4
+  - model: zai/glm-5-3
+  - model: zai/glm-5-3-flash
+prices:
+  - market: US
+    period: monthly
+    amount: 18
+    currency: USD
+    checked_on: 2026-12-19
+notes:
+  - Regular monthly price. ZCode also displays a promotional price of $12.6 at the check date.

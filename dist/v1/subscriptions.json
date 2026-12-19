@@ -27,7 +27,7 @@
         "amount": 100,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
@@ -58,7 +58,7 @@
         "amount": 20,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
@@ -93,7 +93,7 @@
         "amount": 200,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
@@ -108,7 +108,7 @@
     "limits_raw": "2x higher than standard limits",
     "models": [
       {
-        "model": "google/gemini-4-hydrogen"
+        "model": "google/gemini-helium"
       }
     ],
     "prices": [
@@ -118,7 +118,7 @@
         "amount": 4.99,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
@@ -136,7 +136,7 @@
         "model": "google/gemini-4-neon"
       },
       {
-        "model": "google/gemini-4-hydrogen"
+        "model": "google/gemini-helium"
       }
     ],
     "prices": [
@@ -146,7 +146,7 @@
         "amount": 19.99,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
@@ -167,7 +167,7 @@
         "model": "google/gemini-4-neon"
       },
       {
-        "model": "google/gemini-4-hydrogen"
+        "model": "google/gemini-helium"
       }
     ],
     "prices": [
@@ -177,7 +177,7 @@
         "amount": 199.99,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
@@ -198,7 +198,7 @@
         "model": "google/gemini-4-neon"
       },
       {
-        "model": "google/gemini-4-hydrogen"
+        "model": "google/gemini-helium"
       }
     ],
     "prices": [
@@ -208,11 +208,378 @@
         "amount": 99.99,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
       "Official US monthly price; models and usage wording per gemini.google/us/subscriptions and support.google.com/gemini/answer/16275805."
+    ]
+  },
+  {
+    "id": "meta/muse-code-everyday-usage",
+    "provider": "meta",
+    "name": "Muse Code Everyday Usage",
+    "status": "active",
+    "limits_raw": "Send 10-50 prompts every 5 hours",
+    "models": [
+      {
+        "model": "meta/muse-spark-1-3"
+      },
+      {
+        "model": "meta/muse-wonder-1-0"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 5,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Muse Spark is represented by the current Spark 1.3 version."
+    ]
+  },
+  {
+    "id": "meta/muse-code-high-usage",
+    "provider": "meta",
+    "name": "Muse Code High Usage",
+    "status": "active",
+    "limits_raw": "5x more usage than the Everyday Usage plan",
+    "models": [
+      {
+        "model": "meta/muse-spark-1-3"
+      },
+      {
+        "model": "meta/muse-wonder-1-0"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 15,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Muse Spark is represented by the current Spark 1.3 version."
+    ]
+  },
+  {
+    "id": "meta/muse-code-maximum-usage",
+    "provider": "meta",
+    "name": "Muse Code Maximum Usage",
+    "status": "active",
+    "limits_raw": "80x more usage than the Everyday Usage plan",
+    "models": [
+      {
+        "model": "meta/muse-spark-1-3"
+      },
+      {
+        "model": "meta/muse-wonder-1-0"
+      },
+      {
+        "model": "meta/muse-wonder-full-1-0"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 200,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Muse Spark is represented by the current Spark 1.3 version."
+    ]
+  },
+  {
+    "id": "meta/muse-code-power-usage",
+    "provider": "meta",
+    "name": "Muse Code Power Usage",
+    "status": "active",
+    "limits_raw": "20x more usage than the Everyday Usage plan",
+    "models": [
+      {
+        "model": "meta/muse-spark-1-3"
+      },
+      {
+        "model": "meta/muse-wonder-1-0"
+      },
+      {
+        "model": "meta/muse-wonder-full-1-0"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 50,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Muse Spark is represented by the current Spark 1.3 version."
+    ]
+  },
+  {
+    "id": "minimax/minimax-m-plan-build",
+    "provider": "minimax",
+    "name": "MiniMax M Plan Build",
+    "status": "active",
+    "limits_raw": "7.5× Go usage",
+    "models": [
+      {
+        "model": "minimax/minimax-m4"
+      },
+      {
+        "model": "minimax/minimax-m3-1-flash"
+      },
+      {
+        "model": "deepseek/deepseek-v4-1-flash"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 132,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Shared M Plan quota. No 5-hour limit on M4 and DeepSeek V4.1 Flash."
+    ]
+  },
+  {
+    "id": "minimax/minimax-m-plan-explore",
+    "provider": "minimax",
+    "name": "MiniMax M Plan Explore",
+    "status": "active",
+    "limits_raw": "3× Go usage",
+    "models": [
+      {
+        "model": "minimax/minimax-m4"
+      },
+      {
+        "model": "minimax/minimax-m3-1-flash"
+      },
+      {
+        "model": "deepseek/deepseek-v4-1-flash"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 55,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Shared M Plan quota. No 5-hour limit on M4 and DeepSeek V4.1 Flash."
+    ]
+  },
+  {
+    "id": "minimax/minimax-m-plan-go",
+    "provider": "minimax",
+    "name": "MiniMax M Plan Go",
+    "status": "active",
+    "limits_raw": "More usage",
+    "models": [
+      {
+        "model": "minimax/minimax-m4"
+      },
+      {
+        "model": "minimax/minimax-m3-1-flash"
+      },
+      {
+        "model": "deepseek/deepseek-v4-1-flash"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 22,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Shared M Plan quota. No 5-hour limit on M4 and DeepSeek V4.1 Flash."
+    ]
+  },
+  {
+    "id": "minimax/minimax-m-plan-scale",
+    "provider": "minimax",
+    "name": "MiniMax M Plan Scale",
+    "status": "active",
+    "limits_raw": "11.5× Go usage",
+    "models": [
+      {
+        "model": "minimax/minimax-m4"
+      },
+      {
+        "model": "minimax/minimax-m3-1-flash"
+      },
+      {
+        "model": "deepseek/deepseek-v4-1-flash"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 200,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Shared M Plan quota. No 5-hour limit on M4 and DeepSeek V4.1 Flash."
+    ]
+  },
+  {
+    "id": "mistral/vibe-pro",
+    "provider": "mistral",
+    "name": "Vibe Pro",
+    "status": "active",
+    "limits_raw": "Subject to fair usage limits",
+    "models": [
+      {
+        "model": "mistral/mistral-large-4"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 14.99,
+        "currency": "USD",
+        "tax_included": false,
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Formerly Le Chat Pro. Includes Vibe for Code."
+    ]
+  },
+  {
+    "id": "moonshot/kimi-max",
+    "provider": "moonshot",
+    "name": "Kimi Max",
+    "status": "active",
+    "limits_raw": "5x Agent credits",
+    "models": [
+      {
+        "model": "moonshot/kimi-k3"
+      },
+      {
+        "model": "moonshot/kimi-k3-1-pro"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 99,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Kimi Code includes the 1M context option and K3.1 Pro Highspeed."
+    ]
+  },
+  {
+    "id": "moonshot/kimi-plus",
+    "provider": "moonshot",
+    "name": "Kimi Plus",
+    "status": "active",
+    "limits_raw": "More Agent credits",
+    "models": [
+      {
+        "model": "moonshot/kimi-k3"
+      },
+      {
+        "model": "moonshot/kimi-k3-1-pro"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 19,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Kimi Code included. Full 1M context requires Pro or above."
+    ]
+  },
+  {
+    "id": "moonshot/kimi-pro",
+    "provider": "moonshot",
+    "name": "Kimi Pro",
+    "status": "active",
+    "limits_raw": "2x Agent credits",
+    "models": [
+      {
+        "model": "moonshot/kimi-k3"
+      },
+      {
+        "model": "moonshot/kimi-k3-1-pro"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 39,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Kimi Code includes the 1M context option and K3.1 Pro Highspeed."
+    ]
+  },
+  {
+    "id": "moonshot/kimi-ultra",
+    "provider": "moonshot",
+    "name": "Kimi Ultra",
+    "status": "active",
+    "limits_raw": "10x Agent credits",
+    "models": [
+      {
+        "model": "moonshot/kimi-k3"
+      },
+      {
+        "model": "moonshot/kimi-k3-1-pro"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 199,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Kimi Code includes the 1M context option and K3.1 Pro Highspeed."
     ]
   },
   {
@@ -222,6 +589,15 @@
     "status": "active",
     "limits_raw": "Expanded messages and uploads; limits apply",
     "models": [
+      {
+        "model": "openai/gpt-6-3-astra"
+      },
+      {
+        "model": "openai/gpt-6-2-astra"
+      },
+      {
+        "model": "openai/gpt-6-1-terra"
+      },
       {
         "model": "openai/gpt-6-2-sol"
       },
@@ -239,11 +615,11 @@
         "amount": 20,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
-      "Official price \"$20/month (billed monthly)\". Models per the plan comparison on chatgpt.com/pricing (latest Sol, Astra and Luna models listed for ChatGPT)."
+      "Official price \"$20/month (billed monthly)\". Models per the plan comparison on chatgpt.com/pricing (selected GPT-6 models)."
     ]
   },
   {
@@ -253,6 +629,15 @@
     "status": "active",
     "limits_raw": "Expanded; twice the previous Work and Codex allowance",
     "models": [
+      {
+        "model": "openai/gpt-6-3-astra"
+      },
+      {
+        "model": "openai/gpt-6-2-astra"
+      },
+      {
+        "model": "openai/gpt-6-1-terra"
+      },
       {
         "model": "openai/gpt-6-2-sol"
       },
@@ -270,11 +655,11 @@
         "amount": 100,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
-      "Official price from the Pro tier table. Models per the plan comparison on chatgpt.com/pricing (latest Sol, Astra and Luna models listed for ChatGPT)."
+      "Official price from the Pro tier table. Models per the plan comparison on chatgpt.com/pricing (selected GPT-6 models)."
     ]
   },
   {
@@ -284,6 +669,15 @@
     "status": "active",
     "limits_raw": "Expanded; more usage than Pro 100",
     "models": [
+      {
+        "model": "openai/gpt-6-3-astra"
+      },
+      {
+        "model": "openai/gpt-6-2-astra"
+      },
+      {
+        "model": "openai/gpt-6-1-terra"
+      },
       {
         "model": "openai/gpt-6-2-sol"
       },
@@ -301,11 +695,11 @@
         "amount": 200,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
-      "Official price from the Pro tier table. Models per the plan comparison on chatgpt.com/pricing (latest Sol, Astra and Luna models listed for ChatGPT)."
+      "Official price from the Pro tier table. Models per the plan comparison on chatgpt.com/pricing (selected GPT-6 models)."
     ]
   },
   {
@@ -315,6 +709,15 @@
     "status": "active",
     "limits_raw": "Expanded; highest included usage of the Pro plans",
     "models": [
+      {
+        "model": "openai/gpt-6-3-astra"
+      },
+      {
+        "model": "openai/gpt-6-2-astra"
+      },
+      {
+        "model": "openai/gpt-6-1-terra"
+      },
       {
         "model": "openai/gpt-6-2-sol"
       },
@@ -332,11 +735,202 @@
         "amount": 500,
         "currency": "USD",
         "tax_included": false,
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-19"
       }
     ],
     "notes": [
-      "Official price from the Pro tier table. Models per the plan comparison on chatgpt.com/pricing (latest Sol, Astra and Luna models listed for ChatGPT)."
+      "Official price from the Pro tier table. Models per the plan comparison on chatgpt.com/pricing (selected GPT-6 models)."
+    ]
+  },
+  {
+    "id": "xai/x-plus",
+    "provider": "xai",
+    "name": "The X Subscription Plus",
+    "status": "active",
+    "limits_raw": "Base",
+    "models": [
+      {
+        "model": "xai/grok-4-7"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 8,
+        "currency": "USD",
+        "tax_included": false,
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Grok 4.7 access via Grok Build. Included usage is shared across the plan.",
+      "Plus is limited to medium effort without Fast mode."
+    ]
+  },
+  {
+    "id": "xai/x-premium",
+    "provider": "xai",
+    "name": "The X Subscription Premium",
+    "status": "active",
+    "limits_raw": "4x",
+    "models": [
+      {
+        "model": "xai/grok-4-7"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 30,
+        "currency": "USD",
+        "tax_included": false,
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Grok 4.7 access via Grok Build. Included usage is shared across the plan."
+    ]
+  },
+  {
+    "id": "xai/x-super",
+    "provider": "xai",
+    "name": "The X Subscription Super",
+    "status": "active",
+    "limits_raw": "15x",
+    "models": [
+      {
+        "model": "xai/grok-4-7"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 100,
+        "currency": "USD",
+        "tax_included": false,
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Grok 4.7 access via Grok Build. Included usage is shared across the plan."
+    ]
+  },
+  {
+    "id": "xai/x-ultra",
+    "provider": "xai",
+    "name": "The X Subscription Ultra",
+    "status": "active",
+    "limits_raw": "50x",
+    "models": [
+      {
+        "model": "xai/grok-4-7"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 200,
+        "currency": "USD",
+        "tax_included": false,
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Grok 4.7 access via Grok Build. Included usage is shared across the plan."
+    ]
+  },
+  {
+    "id": "zai/glm-coding-lite",
+    "provider": "zai",
+    "name": "GLM Coding Lite",
+    "status": "active",
+    "limits_raw": "5-Hour Credits: 2,000 / Weekly Credits: 10,000",
+    "models": [
+      {
+        "model": "zai/glm-5-4"
+      },
+      {
+        "model": "zai/glm-5-3"
+      },
+      {
+        "model": "zai/glm-5-3-flash"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 18,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Regular monthly price. ZCode also displays a promotional price of $12.6 at the check date."
+    ]
+  },
+  {
+    "id": "zai/glm-coding-max",
+    "provider": "zai",
+    "name": "GLM Coding Max",
+    "status": "active",
+    "limits_raw": "5-Hour Credits: 28,000 / Weekly Credits: 140,000",
+    "models": [
+      {
+        "model": "zai/glm-5-4"
+      },
+      {
+        "model": "zai/glm-5-3"
+      },
+      {
+        "model": "zai/glm-5-3-flash"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 168,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Regular monthly price. ZCode also displays a promotional price of $117.6 at the check date."
+    ]
+  },
+  {
+    "id": "zai/glm-coding-pro",
+    "provider": "zai",
+    "name": "GLM Coding Pro",
+    "status": "active",
+    "limits_raw": "5-Hour Credits: 12,000 / Weekly Credits: 60,000",
+    "models": [
+      {
+        "model": "zai/glm-5-4"
+      },
+      {
+        "model": "zai/glm-5-3"
+      },
+      {
+        "model": "zai/glm-5-3-flash"
+      }
+    ],
+    "prices": [
+      {
+        "market": "US",
+        "period": "monthly",
+        "amount": 80,
+        "currency": "USD",
+        "checked_on": "2026-12-19"
+      }
+    ],
+    "notes": [
+      "Regular monthly price. ZCode also displays a promotional price of $56 at the check date."
     ]
   }
 ]

@@ -1,0 +1,13 @@
+model: minimax/minimax-m3-1-flash
+provider: minimax
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: standard
+    label: Standard
+    input: 0.15
+    output: 0.6
+    cache_read: 0.015
+checked_on: 2026-12-19

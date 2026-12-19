@@ -1,0 +1,14 @@
+model: mistral/mistral-small-4
+provider: mistral
+status: active
+currency: USD
+unit: per_mtok
+caching: none
+tiers:
+  - id: standard
+    label: Standard
+    input: 0.15
+    output: 0.6
+checked_on: 2026-12-19
+notes:
+  - Standard inference in USD.

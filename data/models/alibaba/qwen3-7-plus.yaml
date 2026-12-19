@@ -1,0 +1,8 @@
+id: alibaba/qwen3-7-plus
+developer: alibaba
+name: Qwen3.7 Plus
+status: active
+aliases:
+  - qwen3.7-plus-2026-05-26
+context_tokens: 1000000
+checked_on: 2026-12-19

@@ -1,0 +1,16 @@
+id: mistral/vibe-pro
+provider: mistral
+name: Vibe Pro
+status: active
+limits_raw: Subject to fair usage limits
+models:
+  - model: mistral/mistral-large-4
+prices:
+  - market: US
+    period: monthly
+    amount: 14.99
+    currency: USD
+    tax_included: false
+    checked_on: 2026-12-19
+notes:
+  - Formerly Le Chat Pro. Includes Vibe for Code.

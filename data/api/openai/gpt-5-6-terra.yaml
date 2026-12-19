@@ -32,4 +32,4 @@ tiers:
     cache_write:
       30m: 5
       12h: 10
-checked_on: 2026-12-10
+checked_on: 2026-12-19

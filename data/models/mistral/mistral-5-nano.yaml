@@ -1,0 +1,11 @@
+id: mistral/mistral-5-nano
+developer: mistral
+name: Mistral 5 Nano
+status: active
+aliases:
+  - mistral-5-nano
+  - mistral-5-0-nano
+context_tokens: 1000000
+checked_on: 2026-12-19
+notes:
+  - Public preview.

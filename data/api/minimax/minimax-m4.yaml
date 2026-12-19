@@ -1,0 +1,35 @@
+model: minimax/minimax-m4
+provider: minimax
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: standard
+    label: Standard
+    input: 0.8
+    output: 3.1
+    cache_read: 0.05
+  - id: highspeed
+    label: Highspeed
+    when:
+      service_tier: fast
+    input: 1.6
+    output: 6.2
+    cache_read: 0.1
+  - id: us
+    label: US hosting by partners
+    when:
+      inference_region: US
+    input: 1.2
+    output: 4.65
+    cache_read: 0.075
+  - id: us-highspeed
+    label: US hosting by partners, Highspeed
+    when:
+      inference_region: US
+      service_tier: fast
+    input: 2.4
+    output: 9.3
+    cache_read: 0.15
+checked_on: 2026-12-19

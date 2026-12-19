@@ -1,0 +1,10 @@
+id: mistral/mistral-small-4
+developer: mistral
+name: Mistral Small 4
+status: active
+aliases:
+  - mistral-small-4-0-26-03
+  - mistral-small-2603
+  - mistral-small-latest
+context_tokens: 256000
+checked_on: 2026-12-19

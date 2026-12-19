@@ -1,0 +1,10 @@
+id: mistral
+name: Mistral AI
+website: https://mistral.ai
+pricing_pages:
+  api:
+    url: https://docs.mistral.ai/inference/pricing
+    label: Mistral inference pricing
+  subscriptions:
+    url: https://mistral.ai/pricing/
+    label: Mistral Vibe plans

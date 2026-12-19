@@ -1,0 +1,8 @@
+id: xai/grok-4-20-0309-non-reasoning
+developer: xai
+name: Grok 4.20 0309 Non-Reasoning
+status: active
+aliases:
+  - grok-4.20-0309-non-reasoning
+context_tokens: 1000000
+checked_on: 2026-12-19

@@ -1,0 +1,16 @@
+id: meta/muse-code-high-usage
+provider: meta
+name: Muse Code High Usage
+status: active
+limits_raw: 5x more usage than the Everyday Usage plan
+models:
+  - model: meta/muse-spark-1-3
+  - model: meta/muse-wonder-1-0
+prices:
+  - market: US
+    period: monthly
+    amount: 15
+    currency: USD
+    checked_on: 2026-12-19
+notes:
+  - Muse Spark is represented by the current Spark 1.3 version.

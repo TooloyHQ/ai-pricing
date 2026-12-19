@@ -1,0 +1,16 @@
+id: moonshot/kimi-ultra
+provider: moonshot
+name: Kimi Ultra
+status: active
+limits_raw: 28x Agent credits
+models:
+  - model: moonshot/kimi-k3
+  - model: moonshot/kimi-k3-1-pro
+prices:
+  - market: CN
+    period: monthly
+    amount: 1399
+    currency: CNY
+    checked_on: 2026-12-19
+notes:
+  - Kimi Code includes the 1M context option and K3.1 Pro Highspeed.

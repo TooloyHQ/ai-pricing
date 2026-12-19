@@ -1,0 +1,16 @@
+id: xai/x-ultra
+provider: xai
+name: The X Subscription Ultra
+status: active
+limits_raw: 50x
+models:
+  - model: xai/grok-4-7
+prices:
+  - market: US
+    period: monthly
+    amount: 200
+    currency: USD
+    tax_included: false
+    checked_on: 2026-12-19
+notes:
+  - Grok 4.7 access via Grok Build. Included usage is shared across the plan.

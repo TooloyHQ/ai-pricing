@@ -1,0 +1,16 @@
+id: xai/x-premium
+provider: xai
+name: The X Subscription Premium
+status: active
+limits_raw: 4x
+models:
+  - model: xai/grok-4-7
+prices:
+  - market: US
+    period: monthly
+    amount: 30
+    currency: USD
+    tax_included: false
+    checked_on: 2026-12-19
+notes:
+  - Grok 4.7 access via Grok Build. Included usage is shared across the plan.

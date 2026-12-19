@@ -1,0 +1,15 @@
+id: moonshot/kimi-go
+provider: moonshot
+name: Kimi Go
+status: active
+limits_raw: More Agent credits
+models:
+  - model: moonshot/kimi-k3
+prices:
+  - market: CN
+    period: monthly
+    amount: 49
+    currency: CNY
+    checked_on: 2026-12-19
+notes:
+  - Kimi workspace only. Kimi Code is excluded.
