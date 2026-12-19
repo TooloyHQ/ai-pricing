@@ -43,13 +43,13 @@ openai/chatgpt-pro-200/gpt-6-luna@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Lu
 openai/chatgpt-pro-500/gpt-6-2-sol@US-monthly,subscription,OpenAI,OpenAI,GPT-6.2 Sol,ChatGPT Pro 500,US,monthly,USD,500,,,,,,,,,,Expanded; highest included usage of the Pro plans,https://chatgpt.com/pricing,2026-12-09
 openai/chatgpt-pro-500/gpt-6-astra@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Astra,ChatGPT Pro 500,US,monthly,USD,500,,,,,,,,,,Expanded; highest included usage of the Pro plans,https://chatgpt.com/pricing,2026-12-09
 openai/chatgpt-pro-500/gpt-6-luna@US-monthly,subscription,OpenAI,OpenAI,GPT-6 Luna,ChatGPT Pro 500,US,monthly,USD,500,,,,,,,,,,Expanded; highest included usage of the Pro plans,https://chatgpt.com/pricing,2026-12-09
-openai/gpt-5-6-luna@api,usage,OpenAI,OpenAI,GPT-5.6 Luna,,,,USD,,,,0.2,1.2,0.02,0.25,30m,,0.0304,,https://developers.openai.com/api/docs/pricing,2026-12-10
-openai/gpt-5-6-sol@api,usage,OpenAI,OpenAI,GPT-5.6 Sol,,,,USD,,,,5,30,0.5,6.25,30m,,0.76,,https://developers.openai.com/api/docs/pricing,2026-12-10
-openai/gpt-5-6-terra@api,usage,OpenAI,OpenAI,GPT-5.6 Terra,,,,USD,,,,2,12,0.2,2.5,30m,,0.304,,https://developers.openai.com/api/docs/pricing,2026-12-10
-openai/gpt-6-1-sol@api,usage,OpenAI,OpenAI,GPT-6.1 Sol,,,,USD,,,,2,10,0.1,2.5,30m,,0.197,,https://developers.openai.com/api/docs/pricing,2026-12-10
-openai/gpt-6-1-terra@api,usage,OpenAI,OpenAI,GPT-6.1 Terra,,,,USD,,,,1,5,0.05,1.25,30m,,0.0985,,https://developers.openai.com/api/docs/pricing,2026-12-10
-openai/gpt-6-2-astra@api,usage,OpenAI,OpenAI,GPT-6.2 Astra,,,,USD,,,,8,40,0.4,10,30m,,0.788,,https://developers.openai.com/api/docs/pricing,2026-12-10
-openai/gpt-6-2-sol@api,usage,OpenAI,OpenAI,GPT-6.2 Sol,,,,USD,,,,2,10,0.1,2.5,30m,,0.197,,https://developers.openai.com/api/docs/pricing,2026-12-10
-openai/gpt-6-astra@api,usage,OpenAI,OpenAI,GPT-6 Astra,,,,USD,,,,10,50,1,12.5,30m,,1.47,,https://developers.openai.com/api/docs/pricing,2026-12-10
-openai/gpt-6-luna@api,usage,OpenAI,OpenAI,GPT-6 Luna,,,,USD,,,,0.1,0.5,0.01,0.125,30m,,0.0147,,https://developers.openai.com/api/docs/pricing,2026-12-10
-openai/gpt-6-sol@api,usage,OpenAI,OpenAI,GPT-6 Sol,,,,USD,,,,2,10,0.2,2.5,30m,,0.294,,https://developers.openai.com/api/docs/pricing,2026-12-10
+openai/gpt-5-6-luna@api,usage,OpenAI,OpenAI,GPT-5.6 Luna,,,,USD,,,,0.4,2.4,0.04,0.5,30m,,0.0608,,https://developers.openai.com/api/docs/pricing,2026-12-19
+openai/gpt-5-6-sol@api,usage,OpenAI,OpenAI,GPT-5.6 Sol,,,,USD,,,,10,60,1,12.5,30m,,1.52,,https://developers.openai.com/api/docs/pricing,2026-12-19
+openai/gpt-5-6-terra@api,usage,OpenAI,OpenAI,GPT-5.6 Terra,,,,USD,,,,4,24,0.4,5,30m,,0.608,,https://developers.openai.com/api/docs/pricing,2026-12-19
+openai/gpt-6-1-sol@api,usage,OpenAI,OpenAI,GPT-6.1 Sol,,,,USD,,,,12,60,0.6,15,30m,,1.182,,https://developers.openai.com/api/docs/pricing,2026-12-19
+openai/gpt-6-1-terra@api,usage,OpenAI,OpenAI,GPT-6.1 Terra,,,,USD,,,,2,10,0.1,2.5,30m,,0.197,,https://developers.openai.com/api/docs/pricing,2026-12-19
+openai/gpt-6-2-astra@api,usage,OpenAI,OpenAI,GPT-6.2 Astra,,,,USD,,,,24,120,1.2,30,30m,,2.364,,https://developers.openai.com/api/docs/pricing,2026-12-19
+openai/gpt-6-2-sol@api,usage,OpenAI,OpenAI,GPT-6.2 Sol,,,,USD,,,,6,30,0.3,7.5,30m,,0.591,,https://developers.openai.com/api/docs/pricing,2026-12-19
+openai/gpt-6-astra@api,usage,OpenAI,OpenAI,GPT-6 Astra,,,,USD,,,,60,300,6,75,30m,,8.82,,https://developers.openai.com/api/docs/pricing,2026-12-19
+openai/gpt-6-luna@api,usage,OpenAI,OpenAI,GPT-6 Luna,,,,USD,,,,0.2,1,0.02,0.25,30m,,0.0294,,https://developers.openai.com/api/docs/pricing,2026-12-19
+openai/gpt-6-sol@api,usage,OpenAI,OpenAI,GPT-6 Sol,,,,USD,,,,4,20,0.4,5,30m,,0.588,,https://developers.openai.com/api/docs/pricing,2026-12-19
