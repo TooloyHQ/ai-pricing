@@ -1,5 +1,16 @@
 [
   {
+    "id": "alibaba",
+    "name": "Alibaba Cloud",
+    "website": "https://www.alibabacloud.com",
+    "pricing_pages": {
+      "api": {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+        "label": "Model Studio API pricing (Singapore, International deployment)"
+      }
+    }
+  },
+  {
     "id": "anthropic",
     "name": "Anthropic",
     "website": "https://www.anthropic.com",
@@ -11,6 +22,28 @@
       "api": {
         "url": "https://platform.claude.com/docs/en/about-claude/pricing",
         "label": "Claude API pricing"
+      }
+    }
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "website": "https://www.cloudflare.com",
+    "pricing_pages": {
+      "api": {
+        "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+        "label": "Workers AI pricing"
+      }
+    }
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "website": "https://www.deepseek.com",
+    "pricing_pages": {
+      "api": {
+        "url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "label": "DeepSeek API pricing"
       }
     }
   },
@@ -30,6 +63,66 @@
     }
   },
   {
+    "id": "meta",
+    "name": "Meta",
+    "website": "https://www.meta.ai",
+    "pricing_pages": {
+      "api": {
+        "url": "https://dev.meta.ai/products/meta-model-api",
+        "label": "Meta Model API"
+      },
+      "subscriptions": {
+        "url": "https://dev.meta.ai/products/muse-code",
+        "label": "Muse Code"
+      }
+    }
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax",
+    "website": "https://www.minimax.io",
+    "pricing_pages": {
+      "api": {
+        "url": "https://platform.minimax.io/docs/pricing/overview",
+        "label": "MiniMax API pricing"
+      },
+      "subscriptions": {
+        "url": "https://www.minimax.io/m-plan",
+        "label": "MiniMax M Plan"
+      }
+    }
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral AI",
+    "website": "https://mistral.ai",
+    "pricing_pages": {
+      "api": {
+        "url": "https://docs.mistral.ai/inference/pricing",
+        "label": "Mistral inference pricing"
+      },
+      "subscriptions": {
+        "url": "https://mistral.ai/pricing/",
+        "label": "Mistral Vibe plans"
+      }
+    }
+  },
+  {
+    "id": "moonshot",
+    "name": "Moonshot AI",
+    "website": "https://www.kimi.ai",
+    "pricing_pages": {
+      "api": {
+        "url": "https://platform.kimi.ai/docs/pricing/chat",
+        "label": "Kimi API inference pricing"
+      },
+      "subscriptions": {
+        "url": "https://www.kimi.ai/help/membership/membership-pricing",
+        "label": "Kimi international membership (US, USD)"
+      }
+    }
+  },
+  {
     "id": "openai",
     "name": "OpenAI",
     "website": "https://openai.com",
@@ -41,6 +134,40 @@
       "api": {
         "url": "https://developers.openai.com/api/docs/pricing",
         "label": "OpenAI API pricing"
+      }
+    }
+  },
+  {
+    "id": "xai",
+    "name": "SpaceXSI",
+    "aliases": [
+      "xAI",
+      "Grok"
+    ],
+    "website": "https://grok.com",
+    "pricing_pages": {
+      "api": {
+        "url": "https://docs.grok.com/developers/pricing",
+        "label": "Grok API pricing"
+      },
+      "subscriptions": {
+        "url": "https://docs.grok.com/x-subscription/pricing",
+        "label": "The X Subscription pricing"
+      }
+    }
+  },
+  {
+    "id": "zai",
+    "name": "Z.ai",
+    "website": "https://z.ai",
+    "pricing_pages": {
+      "api": {
+        "url": "https://docs.z.ai/guides/overview/pricing",
+        "label": "Z.ai API pricing"
+      },
+      "subscriptions": {
+        "url": "https://zcode.z.ai/en",
+        "label": "GLM Coding Plan"
       }
     }
   }

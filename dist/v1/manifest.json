@@ -7,39 +7,39 @@
   "checked_through": "2026-12-19",
   "files": {
     "organizations.json": {
-      "sha256": "84148e62d0c055d65365edd1d8f2e13b88fdf68b54e64edd189619119de41804",
-      "bytes": 1116,
-      "records": 3
+      "sha256": "ee788ca604e3521e2045db8ff711f7455a7a12c802edf9a6afaa9a1a220fb158",
+      "bytes": 4241,
+      "records": 12
     },
     "models.json": {
-      "sha256": "0b20a67e0e7f6150375a7251c3ea2f8ea02c17e7ebe193a9778c3b3d4004850f",
-      "bytes": 3324,
-      "records": 22
+      "sha256": "979e4b91cbc40af79dfa22c8c386decc47a4ad930f8edcea88ae17a747cdc7a5",
+      "bytes": 13729,
+      "records": 64
     },
     "subscriptions.json": {
-      "sha256": "4a5361f662ce49f44a795bc368ae440cd563123dbaab7f5e81bc88d746cbfb48",
-      "bytes": 8646,
-      "records": 11
+      "sha256": "fb8d21a917cc1d9a2f5d64ff16a80c09b4cfd526f8210c4473ef1b8b4727ded0",
+      "bytes": 21215,
+      "records": 31
     },
     "api.json": {
-      "sha256": "c42e10856da9007519ec314811bdf5af33d9830ae8fe41086bef06aaaebaf40f",
-      "bytes": 17277,
-      "records": 22
+      "sha256": "b83f221cd99a790ba4bac0960a5410b5ee0174d6680d41dd12f9f3c75291d6b0",
+      "bytes": 44041,
+      "records": 63
     },
     "usage.json": {
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "bytes": 3,
-      "records": 0
+      "sha256": "9495669afb1e33607ea6ffab2344f815f57a087b380fc86fbffe0db28b123e86",
+      "bytes": 2446,
+      "records": 4
     },
     "offers.json": {
-      "sha256": "00d1288f481253a944296897d40f173191e7342c3ed4551af34f59d7bdab1e3c",
-      "bytes": 43109,
-      "records": 54
+      "sha256": "e3b8c5e2d41a7cc0ab2786061a3d59b03c5c0a0f89d04beef3dabe3253a4a13b",
+      "bytes": 118885,
+      "records": 151
     },
     "offers.csv": {
-      "sha256": "0437caa9fbfd8834b8b0cddda954731069674e2f940f2a2f52d019b4a40ecf12",
-      "bytes": 11048,
-      "records": 54
+      "sha256": "40ddb18ab4294329c0d54de8a84a81cda2a37709def665790b89fe36b3f18c61",
+      "bytes": 29831,
+      "records": 151
     }
   }
 }

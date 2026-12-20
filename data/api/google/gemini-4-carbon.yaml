@@ -10,6 +10,6 @@ tiers:
     input: 4
     output: 20
     cache_read: 0.2
-checked_on: 2026-12-10
+checked_on: 2026-12-19
 notes:
-  - Cache read excludes the separate cache storage charge.
+  - Implicit caching only. Explicit caching is not supported.

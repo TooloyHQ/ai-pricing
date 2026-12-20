@@ -1,12 +1,25 @@
 # Changelog
 
-Releases use semantic version tags `vMAJOR.MINOR.PATCH`:
+Releases use semantic version tags `vMAJOR.MINOR.PATCH`. What bumps which number is defined in [CONVENTIONS.md](docs/CONVENTIONS.md#versioning): before `v1.0.0`, only a breaking change to `dist/v1` bumps MINOR; new data, coverage and optional fields are PATCH releases.
 
-- **MAJOR**: a breaking change to the published shape. It moves to a new path (`dist/v2`) and matches the path's number.
-- **MINOR**: new fields or files, or new coverage (a provider, market or billing period).
-- **PATCH**: data updates within the current coverage: changed prices or wording, added or retired models and plans, new usage estimates.
+## Unreleased
 
-Before `v1.0.0` the `dist/v1` shape may still change; such a change bumps MINOR (`v0.1.0`) and is listed here. From `v1.0.0` on the rules above apply.
+- Added 19 models and 18 API price records covering Meta Muse, Cloudflare-hosted Llama, Mistral, MiniMax and additional GLM versions. Muse Wonder Full is subscription-only.
+- Added 16 US monthly plans across Kimi, Z.ai, Meta, Mistral and MiniMax. Kimi prices and Agent credits follow the international monthly plans, verified against US App Store prices. MiniMax M Plan is verified manually.
+
+- Added USD API pricing and daily checks for 12 models from Moonshot AI, Alibaba Cloud and Z.ai. Coverage includes Kimi K3 batch and highspeed rates, Qwen International list prices and GLM cached input.
+
+- Added Grok (SpaceXSI, ID `xai`), seven text API models with short and long context rates, four US monthly X Subscription plans and daily price checks.
+- Updated DeepSeek V4.1 Flash to the 1214 revision. Peak and off-peak USD rates for Flash and V4 Pro are unchanged.
+
+- Added Gemini Helium and GPT-6.3 Astra API rates and context windows. Updated Google AI and ChatGPT plan coverage, including GPT-6.2 Astra and GPT-6.1 Terra.
+- Updated the Google price check for embedded HTML tables and isolated OpenAI Standard rates from Fast and Ultrafast rates.
+
+## v0.0.2 (2026-12-11)
+
+- New organization: DeepSeek, API only (no subscriptions). DeepSeek V4.1 Flash and DeepSeek V4 Pro, USD prices from the English pricing page, with a daily price check.
+- API prices: optional `peak_hours` and the tier condition `when.hours` (`peak` / `off_peak`) for time-of-day rates. The peak tier is the base tier.
+- First usage estimates, all `low`: Claude Pro, Max and Ultra × Claude Opus 5.5 (Pro measured, Max and Ultra by the official multipliers), ChatGPT Pro 200 × GPT-6 Astra. Evidence in `raw/evidence/`.
 
 ## v0.0.1 (2026-12-10)
 

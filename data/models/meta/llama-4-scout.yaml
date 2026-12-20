@@ -1,0 +1,10 @@
+id: meta/llama-4-scout
+developer: meta
+name: Llama 4 Scout
+status: active
+aliases:
+  - "@cf/meta/llama-4-scout-17b-16e-instruct"
+context_tokens: 131000
+checked_on: 2026-12-19
+notes:
+  - Context window for the Cloudflare Workers AI deployment.

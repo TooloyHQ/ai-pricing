@@ -1,0 +1,14 @@
+model: meta/llama-4-scout
+provider: cloudflare
+status: active
+currency: USD
+unit: per_mtok
+caching: none
+tiers:
+  - id: standard
+    label: Standard
+    input: 0.27
+    output: 0.85
+checked_on: 2026-12-19
+notes:
+  - Workers AI hosted inference. No separate cached input price listed.

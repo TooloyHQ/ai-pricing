@@ -1,0 +1,10 @@
+id: zai
+name: Z.ai
+website: https://z.ai
+pricing_pages:
+  api:
+    url: https://docs.z.ai/guides/overview/pricing
+    label: Z.ai API pricing
+  subscriptions:
+    url: https://zcode.z.ai/en
+    label: GLM Coding Plan

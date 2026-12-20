@@ -1,0 +1,6 @@
+id: google/gemini-helium
+developer: google
+name: Gemini Helium
+status: active
+context_tokens: 1048576
+checked_on: 2026-12-19

@@ -1,6 +1,8 @@
 id: google/gemini-4-neon
 developer: google
-name: Gemini 4 Neon
+name: Gemini Neon
+aliases:
+  - Gemini 4 Neon
 status: active
 context_tokens: 1000000
 checked_on: 2026-12-10

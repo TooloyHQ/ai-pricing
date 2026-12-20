@@ -89,3 +89,22 @@ export function subscriptionFacts(entry, { amount, tax_included, currency }, mar
   if (currency != null) facts.push({ file: entry.file, path: ["prices", i, "currency"], value: currency });
   return facts;
 }
+
+/** Match the standard monthly prices on one market's page by plan name. */
+export function monthlyCheck(provider, market, parsePrices) {
+  return {
+    kind: "subscriptions",
+    parse(html, data) {
+      const facts = [], untracked = [];
+      const prices = parsePrices(htmlText(html));
+      if (!prices.length) throw new Error("No monthly plans found for " + provider);
+      for (const [name, amount] of prices) {
+        if (!Number.isFinite(amount)) throw new Error("Invalid amount for " + name);
+        const entry = data.subscriptions.find(e => e.doc.provider === provider && e.doc.name === name);
+        if (!entry) untracked.push(name);
+        else facts.push(...subscriptionFacts(entry, { amount }, market));
+      }
+      return { facts, untracked };
+    },
+  };
+}

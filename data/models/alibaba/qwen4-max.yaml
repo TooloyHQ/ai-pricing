@@ -1,0 +1,8 @@
+id: alibaba/qwen4-max
+developer: alibaba
+name: Qwen4 Max
+status: active
+aliases:
+  - qwen4-max
+context_tokens: 1000000
+checked_on: 2026-12-19

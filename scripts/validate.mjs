@@ -57,6 +57,7 @@ for (const { file, key, doc } of data.subscriptions) {
   }
   const prices = new Set();
   for (const p of doc.prices) {
+    if (p.market !== "US" || p.currency !== "USD") fail(file, "published subscriptions require US prices in USD");
     const k = `${p.market}/${p.period}`;
     if (prices.has(k)) fail(file, `duplicate price ${k}`);
     prices.add(k);
@@ -90,6 +91,10 @@ for (const { file, key, doc } of data.api) {
     if (i === 0 && w.valid_from && w.valid_from > today) fail(file, `base tier ${t.id} starts on ${w.valid_from}; the base must apply today`);
   });
   if (durations.length && !doc.tiers.some((t) => t.cache_write)) fail(file, "cache_write_durations without any cache_write prices");
+  const hourTiers = doc.tiers.filter((t) => t.when?.hours);
+  if (hourTiers.length && !doc.peak_hours) fail(file, "tiers with when.hours need peak_hours");
+  if (doc.peak_hours && !hourTiers.length) fail(file, "peak_hours without any tier using when.hours");
+  for (const w of doc.peak_hours?.windows ?? []) if (w.from >= w.to) fail(file, `peak_hours window ${w.from}-${w.to} must end after it starts`);
 }
 
 for (const { file, key, doc } of data.usage) {

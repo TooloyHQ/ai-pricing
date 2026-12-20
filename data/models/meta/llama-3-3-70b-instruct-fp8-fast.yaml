@@ -1,0 +1,10 @@
+id: meta/llama-3-3-70b-instruct-fp8-fast
+developer: meta
+name: Llama 3.3 70B Instruct FP8 Fast
+status: active
+aliases:
+  - "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+context_tokens: 24000
+checked_on: 2026-12-19
+notes:
+  - Context window for the Cloudflare Workers AI deployment.

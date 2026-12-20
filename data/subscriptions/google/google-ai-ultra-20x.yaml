@@ -6,13 +6,13 @@ limits_raw: 20x higher usage limits than AI Pro
 models:
   - model: google/gemini-4-carbon
   - model: google/gemini-4-neon
-  - model: google/gemini-4-hydrogen
+  - model: google/gemini-helium
 prices:
   - market: US
     period: monthly
     amount: 199.99
     currency: USD
     tax_included: false
-    checked_on: 2026-12-09
+    checked_on: 2026-12-19
 notes:
   - Official US monthly price; models and usage wording per gemini.google/us/subscriptions and support.google.com/gemini/answer/16275805.

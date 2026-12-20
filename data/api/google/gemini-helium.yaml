@@ -1,0 +1,13 @@
+model: google/gemini-helium
+provider: google
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: standard
+    label: Standard
+    input: 1.5
+    output: 7.5
+    cache_read: 0.075
+checked_on: 2026-12-19

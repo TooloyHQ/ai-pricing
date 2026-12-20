@@ -1,0 +1,13 @@
+id: xai
+name: SpaceXSI
+aliases:
+  - xAI
+  - Grok
+website: https://grok.com
+pricing_pages:
+  api:
+    url: https://docs.grok.com/developers/pricing
+    label: Grok API pricing
+  subscriptions:
+    url: https://docs.grok.com/x-subscription/pricing
+    label: The X Subscription pricing

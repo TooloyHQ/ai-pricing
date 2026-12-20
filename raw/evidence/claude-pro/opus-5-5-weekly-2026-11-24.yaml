@@ -1,0 +1,14 @@
+url: https://github.com/mahonzhan/awesome-coding-plan/blob/2e7eac186ab528dbcf46c3262b37f44e1466ba5c/README.md
+author: mahonzhan
+published_on: 2026-11-24
+license: CC-BY-4.0
+subscription: anthropic/claude-pro
+model: anthropic/claude-opus-5-5
+window: weekly
+share_used: 1
+tokens:
+  total: 615000000
+summary: >-
+  Comparison table row "Claude Pro (Claude Code claude-opus-5.5, updated 2026-11-24)": about 615M tokens per
+  weekly limit (98.46M per 5-hour window, 2.46B per month at four weeks). No token breakdown or test method is
+  published. The same row read 425M per week in its 2026-11-12 version.

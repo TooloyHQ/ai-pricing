@@ -1,5 +1,176 @@
 [
   {
+    "model": "alibaba/qwen3-7-flash",
+    "provider": "alibaba",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit_with_optional_writes",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "when": {
+          "input_tokens": {
+            "lte": 32000
+          }
+        },
+        "input": 0.03,
+        "output": 0.13,
+        "cache_read": 0.006
+      },
+      {
+        "id": "over-32k",
+        "label": "Over 32K",
+        "when": {
+          "input_tokens": {
+            "gt": 32000,
+            "lte": 256000
+          }
+        },
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.02
+      },
+      {
+        "id": "over-256k",
+        "label": "Over 256K",
+        "when": {
+          "input_tokens": {
+            "gt": 256000,
+            "lte": 1000000
+          }
+        },
+        "input": 0.2,
+        "output": 0.8,
+        "cache_read": 0.04
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Singapore endpoint, International deployment. Snapshot list prices. Implicit cache hits cost 20% of input."
+    ]
+  },
+  {
+    "model": "alibaba/qwen3-7-plus",
+    "provider": "alibaba",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit_with_optional_writes",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "when": {
+          "input_tokens": {
+            "lte": 256000
+          }
+        },
+        "input": 0.4,
+        "output": 1.6,
+        "cache_read": 0.08
+      },
+      {
+        "id": "over-256k",
+        "label": "Over 256K",
+        "when": {
+          "input_tokens": {
+            "gt": 256000,
+            "lte": 1000000
+          }
+        },
+        "input": 1.2,
+        "output": 4.8,
+        "cache_read": 0.24
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Singapore endpoint, International deployment. Snapshot list prices. Implicit cache hits cost 20% of input."
+    ]
+  },
+  {
+    "model": "alibaba/qwen3-8-flash",
+    "provider": "alibaba",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit_with_optional_writes",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.15,
+        "output": 0.47
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Singapore endpoint, International deployment. Model-specific implicit cache rates are available only in the console."
+    ]
+  },
+  {
+    "model": "alibaba/qwen3-8-max",
+    "provider": "alibaba",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit_with_optional_writes",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 2,
+        "output": 6
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Singapore endpoint, International deployment. Model-specific implicit cache rates are available only in the console."
+    ]
+  },
+  {
+    "model": "alibaba/qwen4-35b-a3b",
+    "provider": "alibaba",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit_with_optional_writes",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.06,
+        "output": 0.36
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Singapore endpoint, International deployment. Model-specific implicit cache rates are available only in the console."
+    ]
+  },
+  {
+    "model": "alibaba/qwen4-max",
+    "provider": "alibaba",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit_with_optional_writes",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 1.5,
+        "output": 4.5
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Singapore endpoint, International deployment. Model-specific implicit cache rates are available only in the console."
+    ]
+  },
+  {
     "model": "anthropic/claude-fable-5",
     "provider": "anthropic",
     "status": "active",
@@ -234,6 +405,160 @@
     "checked_on": "2026-12-10"
   },
   {
+    "model": "meta/llama-3-3-70b-instruct-fp8-fast",
+    "provider": "cloudflare",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "none",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.293,
+        "output": 2.253
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Workers AI hosted inference. No separate cached input price listed."
+    ]
+  },
+  {
+    "model": "meta/llama-4-scout",
+    "provider": "cloudflare",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "none",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.27,
+        "output": 0.85
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Workers AI hosted inference. No separate cached input price listed."
+    ]
+  },
+  {
+    "model": "deepseek/deepseek-v4-1-flash",
+    "provider": "deepseek",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "peak_hours": {
+      "timezone": "Asia/Shanghai",
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "windows": [
+        {
+          "from": "09:00",
+          "to": "12:00"
+        },
+        {
+          "from": "14:00",
+          "to": "18:00"
+        }
+      ],
+      "excludes": "Chinese public holidays"
+    },
+    "tiers": [
+      {
+        "id": "peak",
+        "label": "Peak",
+        "note": "Weekdays 09:00-12:00 and 14:00-18:00 Beijing time",
+        "when": {
+          "hours": "peak"
+        },
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
+      },
+      {
+        "id": "off-peak",
+        "label": "Off-peak",
+        "note": "All other hours, weekends and Chinese public holidays",
+        "when": {
+          "hours": "off_peak"
+        },
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.003
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "USD prices from the English pricing page. The Chinese page lists separate CNY prices, not a currency conversion."
+    ]
+  },
+  {
+    "model": "deepseek/deepseek-v4-pro",
+    "provider": "deepseek",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "peak_hours": {
+      "timezone": "Asia/Shanghai",
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "windows": [
+        {
+          "from": "09:00",
+          "to": "12:00"
+        },
+        {
+          "from": "14:00",
+          "to": "18:00"
+        }
+      ],
+      "excludes": "Chinese public holidays"
+    },
+    "tiers": [
+      {
+        "id": "peak",
+        "label": "Peak",
+        "note": "Weekdays 09:00-12:00 and 14:00-18:00 Beijing time",
+        "when": {
+          "hours": "peak"
+        },
+        "input": 1.32,
+        "output": 3.96,
+        "cache_read": 0.044
+      },
+      {
+        "id": "off-peak",
+        "label": "Off-peak",
+        "note": "All other hours, weekends and Chinese public holidays",
+        "when": {
+          "hours": "off_peak"
+        },
+        "input": 0.66,
+        "output": 1.98,
+        "cache_read": 0.022
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "USD prices from the English pricing page. The Chinese page lists separate CNY prices, not a currency conversion."
+    ]
+  },
+  {
     "model": "google/gemini-3-8-flash",
     "provider": "google",
     "status": "active",
@@ -264,7 +589,7 @@
         "cache_read": 0.15
       }
     ],
-    "checked_on": "2026-12-10",
+    "checked_on": "2026-12-19",
     "notes": [
       "Cache read excludes the separate cache storage charge."
     ]
@@ -285,9 +610,9 @@
         "cache_read": 0.2
       }
     ],
-    "checked_on": "2026-12-10",
+    "checked_on": "2026-12-19",
     "notes": [
-      "Cache read excludes the separate cache storage charge."
+      "Implicit caching only. Explicit caching is not supported."
     ]
   },
   {
@@ -306,9 +631,9 @@
         "cache_read": 0.075
       }
     ],
-    "checked_on": "2026-12-10",
+    "checked_on": "2026-12-19",
     "notes": [
-      "Cache read excludes the separate cache storage charge."
+      "Implicit caching only. Explicit caching is not supported."
     ]
   },
   {
@@ -327,9 +652,470 @@
         "cache_read": 0.15
       }
     ],
-    "checked_on": "2026-12-10",
+    "checked_on": "2026-12-19",
     "notes": [
-      "Cache read excludes the separate cache storage charge."
+      "Implicit caching only. Explicit caching is not supported."
+    ]
+  },
+  {
+    "model": "google/gemini-helium",
+    "provider": "google",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.075
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "meta/muse-ember-1-0",
+    "provider": "meta",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "short",
+        "label": "Short context",
+        "when": {
+          "prompt_tokens": {
+            "lte": 200000
+          }
+        },
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.004
+      },
+      {
+        "id": "long",
+        "label": "Long context",
+        "when": {
+          "prompt_tokens": {
+            "gt": 200000
+          }
+        },
+        "input": 0.3,
+        "output": 1.5,
+        "cache_read": 0.012
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Meta labels the ranges <200k and >200k. Exactly 200k is assigned to the shorter tier."
+    ]
+  },
+  {
+    "model": "meta/muse-ember-1-1",
+    "provider": "meta",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.07,
+        "output": 0.35,
+        "cache_read": 0.002
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "meta/muse-spark-1-1",
+    "provider": "meta",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 1.25,
+        "output": 4.25,
+        "cache_read": 0.15
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "meta/muse-spark-1-2",
+    "provider": "meta",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 1.25,
+        "output": 4.25,
+        "cache_read": 0.15
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "meta/muse-spark-1-3",
+    "provider": "meta",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 1.25,
+        "output": 4.25,
+        "cache_read": 0.15
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "meta/muse-wonder-1-0",
+    "provider": "meta",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "minimax/minimax-m3",
+    "provider": "minimax",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "when": {
+          "input_tokens": {
+            "lte": 512000
+          }
+        },
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.06
+      },
+      {
+        "id": "long",
+        "label": "Long context",
+        "when": {
+          "input_tokens": {
+            "gt": 512000
+          }
+        },
+        "input": 0.6,
+        "output": 2.4,
+        "cache_read": 0.12
+      },
+      {
+        "id": "priority",
+        "label": "Priority",
+        "when": {
+          "service_tier": "priority",
+          "input_tokens": {
+            "lte": 512000
+          }
+        },
+        "input": 0.45,
+        "output": 1.8,
+        "cache_read": 0.09
+      },
+      {
+        "id": "priority-long",
+        "label": "Priority, long context",
+        "when": {
+          "service_tier": "priority",
+          "input_tokens": {
+            "gt": 512000
+          }
+        },
+        "input": 0.9,
+        "output": 3.6,
+        "cache_read": 0.18
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Includes the permanent 50% discount. The published 512k cutoff is interpreted as 512,000 input tokens."
+    ]
+  },
+  {
+    "model": "minimax/minimax-m3-1-flash",
+    "provider": "minimax",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "minimax/minimax-m4",
+    "provider": "minimax",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.8,
+        "output": 3.1,
+        "cache_read": 0.05
+      },
+      {
+        "id": "highspeed",
+        "label": "Highspeed",
+        "when": {
+          "service_tier": "fast"
+        },
+        "input": 1.6,
+        "output": 6.2,
+        "cache_read": 0.1
+      },
+      {
+        "id": "us",
+        "label": "US hosting by partners",
+        "when": {
+          "inference_region": "US"
+        },
+        "input": 1.2,
+        "output": 4.65,
+        "cache_read": 0.075
+      },
+      {
+        "id": "us-highspeed",
+        "label": "US hosting by partners, Highspeed",
+        "when": {
+          "inference_region": "US",
+          "service_tier": "fast"
+        },
+        "input": 2.4,
+        "output": 9.3,
+        "cache_read": 0.15
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "mistral/mistral-5-flash",
+    "provider": "mistral",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.21,
+        "output": 0.6,
+        "cache_read": 0.025
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Standard inference in USD."
+    ]
+  },
+  {
+    "model": "mistral/mistral-5-nano",
+    "provider": "mistral",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.105,
+        "output": 0.3,
+        "cache_read": 0.0125
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Standard inference in USD."
+    ]
+  },
+  {
+    "model": "mistral/mistral-large-4",
+    "provider": "mistral",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.7,
+        "output": 2.1,
+        "cache_read": 0.07
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Standard inference in USD."
+    ]
+  },
+  {
+    "model": "mistral/mistral-small-4",
+    "provider": "mistral",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "none",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.15,
+        "output": 0.6
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Standard inference in USD."
+    ]
+  },
+  {
+    "model": "moonshot/kimi-k3",
+    "provider": "moonshot",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit_with_optional_writes",
+    "cache_write_durations": [
+      "5m",
+      "1h"
+    ],
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 3,
+        "output": 15,
+        "cache_read": 0.3,
+        "cache_write": {
+          "5m": 3,
+          "1h": 6
+        }
+      },
+      {
+        "id": "batch",
+        "label": "Batch",
+        "when": {
+          "service_tier": "batch"
+        },
+        "input": 1.8,
+        "output": 9,
+        "cache_read": 0.18,
+        "cache_write": {
+          "5m": 1.8,
+          "1h": 3.6
+        }
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Automatic prefix caching uses a 5m TTL by default. The 1h TTL is optional."
+    ]
+  },
+  {
+    "model": "moonshot/kimi-k3-1-pro",
+    "provider": "moonshot",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit_with_optional_writes",
+    "cache_write_durations": [
+      "5m",
+      "1h"
+    ],
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.2,
+        "cache_write": {
+          "5m": 2,
+          "1h": 4
+        }
+      },
+      {
+        "id": "batch",
+        "label": "Batch",
+        "when": {
+          "service_tier": "batch"
+        },
+        "input": 1.2,
+        "output": 6,
+        "cache_read": 0.12,
+        "cache_write": {
+          "5m": 1.2,
+          "1h": 2.4
+        }
+      },
+      {
+        "id": "highspeed",
+        "label": "Highspeed",
+        "when": {
+          "service_tier": "fast"
+        },
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write": {
+          "5m": 4,
+          "1h": 8
+        }
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Automatic prefix caching uses a 5m TTL by default. The 1h TTL is optional.",
+      "Highspeed uses kimi-k3.1-pro-highspeed."
     ]
   },
   {
@@ -676,6 +1462,55 @@
     "checked_on": "2026-12-19"
   },
   {
+    "model": "openai/gpt-6-3-astra",
+    "provider": "openai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit_with_optional_writes",
+    "cache_write_durations": [
+      "30m",
+      "12h"
+    ],
+    "tiers": [
+      {
+        "id": "short-context",
+        "label": "Short context",
+        "note": "≤ 272K input tokens",
+        "when": {
+          "input_tokens": {
+            "lte": 272000
+          }
+        },
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": {
+          "30m": 10,
+          "12h": 20
+        }
+      },
+      {
+        "id": "long-context",
+        "label": "Long context",
+        "note": "> 272K input tokens",
+        "when": {
+          "input_tokens": {
+            "gt": 272000
+          }
+        },
+        "input": 16,
+        "output": 60,
+        "cache_read": 0.8,
+        "cache_write": {
+          "30m": 20,
+          "12h": 40
+        }
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
     "model": "openai/gpt-6-astra",
     "provider": "openai",
     "status": "active",
@@ -821,5 +1656,411 @@
       }
     ],
     "checked_on": "2026-12-19"
+  },
+  {
+    "model": "xai/grok-4-20-0309-non-reasoning",
+    "provider": "xai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "short-context",
+        "label": "Short context",
+        "note": "< 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "lte": 199999
+          }
+        },
+        "input": 1.25,
+        "output": 2.5,
+        "cache_read": 0.2
+      },
+      {
+        "id": "long-context",
+        "label": "Long context",
+        "note": "≥ 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "gt": 199999
+          }
+        },
+        "input": 2.5,
+        "output": 5,
+        "cache_read": 0.4
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "xai/grok-4-20-0309-reasoning",
+    "provider": "xai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "short-context",
+        "label": "Short context",
+        "note": "< 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "lte": 199999
+          }
+        },
+        "input": 1.25,
+        "output": 2.5,
+        "cache_read": 0.2
+      },
+      {
+        "id": "long-context",
+        "label": "Long context",
+        "note": "≥ 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "gt": 199999
+          }
+        },
+        "input": 2.5,
+        "output": 5,
+        "cache_read": 0.4
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "xai/grok-4-20-multi-agent-0309",
+    "provider": "xai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "short-context",
+        "label": "Short context",
+        "note": "< 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "lte": 199999
+          }
+        },
+        "input": 1.25,
+        "output": 2.5,
+        "cache_read": 0.2
+      },
+      {
+        "id": "long-context",
+        "label": "Long context",
+        "note": "≥ 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "gt": 199999
+          }
+        },
+        "input": 2.5,
+        "output": 5,
+        "cache_read": 0.4
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "xai/grok-4-3",
+    "provider": "xai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "short-context",
+        "label": "Short context",
+        "note": "< 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "lte": 199999
+          }
+        },
+        "input": 1.25,
+        "output": 2.5,
+        "cache_read": 0.2
+      },
+      {
+        "id": "long-context",
+        "label": "Long context",
+        "note": "≥ 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "gt": 199999
+          }
+        },
+        "input": 2.5,
+        "output": 5,
+        "cache_read": 0.4
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "xai/grok-4-5",
+    "provider": "xai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "short-context",
+        "label": "Short context",
+        "note": "< 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "lte": 199999
+          }
+        },
+        "input": 2,
+        "output": 6,
+        "cache_read": 0.3
+      },
+      {
+        "id": "long-context",
+        "label": "Long context",
+        "note": "≥ 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "gt": 199999
+          }
+        },
+        "input": 4,
+        "output": 12,
+        "cache_read": 0.6
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "xai/grok-4-6",
+    "provider": "xai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "short-context",
+        "label": "Short context",
+        "note": "< 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "lte": 199999
+          }
+        },
+        "input": 2,
+        "output": 6,
+        "cache_read": 0.5
+      },
+      {
+        "id": "long-context",
+        "label": "Long context",
+        "note": "≥ 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "gt": 199999
+          }
+        },
+        "input": 4,
+        "output": 12,
+        "cache_read": 1
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "xai/grok-4-7",
+    "provider": "xai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "short-context",
+        "label": "Short context",
+        "note": "< 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "lte": 199999
+          }
+        },
+        "input": 2,
+        "output": 6,
+        "cache_read": 0.5
+      },
+      {
+        "id": "long-context",
+        "label": "Long context",
+        "note": "≥ 200K prompt tokens",
+        "when": {
+          "prompt_tokens": {
+            "gt": 199999
+          }
+        },
+        "input": 4,
+        "output": 12,
+        "cache_read": 1
+      }
+    ],
+    "checked_on": "2026-12-19"
+  },
+  {
+    "model": "zai/glm-5",
+    "provider": "zai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 1,
+        "output": 3.2,
+        "cache_read": 0.2
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Cached input storage is temporarily free."
+    ]
+  },
+  {
+    "model": "zai/glm-5-1",
+    "provider": "zai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Cached input storage is temporarily free."
+    ]
+  },
+  {
+    "model": "zai/glm-5-2",
+    "provider": "zai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Cached input storage is temporarily free."
+    ]
+  },
+  {
+    "model": "zai/glm-5-3",
+    "provider": "zai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Cached input storage is temporarily free."
+    ]
+  },
+  {
+    "model": "zai/glm-5-3-flash",
+    "provider": "zai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.03
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Cached input storage is temporarily free."
+    ]
+  },
+  {
+    "model": "zai/glm-5-3-flashx",
+    "provider": "zai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 0.37,
+        "output": 1.25,
+        "cache_read": 0.075
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Cached input storage is temporarily free."
+    ]
+  },
+  {
+    "model": "zai/glm-5-4",
+    "provider": "zai",
+    "status": "active",
+    "currency": "USD",
+    "unit": "per_mtok",
+    "caching": "implicit",
+    "tiers": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
+      }
+    ],
+    "checked_on": "2026-12-19",
+    "notes": [
+      "Cached input storage is temporarily free."
+    ]
   }
 ]

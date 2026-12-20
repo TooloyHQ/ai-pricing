@@ -1,0 +1,15 @@
+model: mistral/mistral-5-flash
+provider: mistral
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit
+tiers:
+  - id: standard
+    label: Standard
+    input: 0.21
+    output: 0.6
+    cache_read: 0.025
+checked_on: 2026-12-19
+notes:
+  - Standard inference in USD.

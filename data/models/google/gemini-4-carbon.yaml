@@ -1,4 +1,6 @@
 id: google/gemini-4-carbon
 developer: google
-name: Gemini 4 Carbon
+name: Gemini Carbon
+aliases:
+  - Gemini 4 Carbon
 status: active

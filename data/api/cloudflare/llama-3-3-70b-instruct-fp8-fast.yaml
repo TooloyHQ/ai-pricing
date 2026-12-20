@@ -1,0 +1,14 @@
+model: meta/llama-3-3-70b-instruct-fp8-fast
+provider: cloudflare
+status: active
+currency: USD
+unit: per_mtok
+caching: none
+tiers:
+  - id: standard
+    label: Standard
+    input: 0.293
+    output: 2.253
+checked_on: 2026-12-19
+notes:
+  - Workers AI hosted inference. No separate cached input price listed.

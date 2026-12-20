@@ -1,0 +1,11 @@
+subscription: anthropic/claude-max
+estimates:
+  - model: anthropic/claude-opus-5-5
+    monthly_tokens: 12300000000
+    confidence: low
+    method: official_multiplier
+    evidence:
+      - raw/evidence/claude-pro/opus-5-5-weekly-2026-11-24.yaml
+    checked_on: 2026-12-11
+    notes:
+      - Claude Pro x Opus 5.5 estimate (2.46B) x 5, from the official "5x Pro usage every 5 hours and every week".

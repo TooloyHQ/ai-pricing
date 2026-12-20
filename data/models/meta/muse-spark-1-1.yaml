@@ -1,0 +1,8 @@
+id: meta/muse-spark-1-1
+developer: meta
+name: Muse Spark 1.1
+status: active
+aliases:
+  - muse-spark-1.1
+context_tokens: 1000000
+checked_on: 2026-12-19

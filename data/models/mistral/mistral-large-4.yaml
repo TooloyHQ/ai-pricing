@@ -1,0 +1,9 @@
+id: mistral/mistral-large-4
+developer: mistral
+name: Mistral Large 4
+status: active
+aliases:
+  - mistral-large-4-0
+  - mistral-large
+context_tokens: 1000000
+checked_on: 2026-12-19

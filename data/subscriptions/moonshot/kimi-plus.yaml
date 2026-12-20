@@ -1,0 +1,16 @@
+id: moonshot/kimi-plus
+provider: moonshot
+name: Kimi Plus
+status: active
+limits_raw: More Agent credits
+models:
+  - model: moonshot/kimi-k3
+  - model: moonshot/kimi-k3-1-pro
+prices:
+  - market: US
+    period: monthly
+    amount: 19
+    currency: USD
+    checked_on: 2026-12-19
+notes:
+  - Kimi Code included. Full 1M context requires Pro or above.

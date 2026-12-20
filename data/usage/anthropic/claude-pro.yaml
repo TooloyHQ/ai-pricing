@@ -1,0 +1,12 @@
+subscription: anthropic/claude-pro
+estimates:
+  - model: anthropic/claude-opus-5-5
+    monthly_tokens: 2460000000
+    confidence: low
+    method: measured
+    measured_to: 2026-11-24
+    evidence:
+      - raw/evidence/claude-pro/opus-5-5-weekly-2026-11-24.yaml
+    checked_on: 2026-12-11
+    notes:
+      - 615M tokens per weekly limit x 4. Single source without token breakdown or published method.

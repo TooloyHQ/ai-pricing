@@ -1,0 +1,31 @@
+model: moonshot/kimi-k3
+provider: moonshot
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit_with_optional_writes
+cache_write_durations:
+  - 5m
+  - 1h
+tiers:
+  - id: standard
+    label: Standard
+    input: 3
+    output: 15
+    cache_read: 0.3
+    cache_write:
+      5m: 3
+      1h: 6
+  - id: batch
+    label: Batch
+    when:
+      service_tier: batch
+    input: 1.8
+    output: 9
+    cache_read: 0.18
+    cache_write:
+      5m: 1.8
+      1h: 3.6
+checked_on: 2026-12-19
+notes:
+  - Automatic prefix caching uses a 5m TTL by default. The 1h TTL is optional.

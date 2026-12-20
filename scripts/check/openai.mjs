@@ -35,9 +35,9 @@ export default [
     kind: "api",
     fetchUrl: (url) => `${url.replace(/\/$/, "")}.md`,
     parse(md, data) {
-      // Standard prices only: everything before the Batch section.
-      const end = md.indexOf("### Batch pricing data");
-      const tables = markdownTables(end > 0 ? md.slice(0, end) : md).filter((t) => t.header[0] === "Model");
+      // Fast and Ultrafast repeat the same model names at different rates.
+      const standard = md.split("### Standard pricing data")[1]?.split(/^### /m)[0];
+      const tables = markdownTables(standard ?? "").filter((t) => t.header[0] === "Model");
       if (!tables.length) throw new Error("standard pricing tables not found");
       const facts = [];
       const untracked = [];

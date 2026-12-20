@@ -1,0 +1,27 @@
+model: alibaba/qwen3-7-plus
+provider: alibaba
+status: active
+currency: USD
+unit: per_mtok
+caching: implicit_with_optional_writes
+tiers:
+  - id: standard
+    label: Standard
+    when:
+      input_tokens:
+        lte: 256000
+    input: 0.4
+    output: 1.6
+    cache_read: 0.08
+  - id: over-256k
+    label: Over 256K
+    when:
+      input_tokens:
+        gt: 256000
+        lte: 1000000
+    input: 1.2
+    output: 4.8
+    cache_read: 0.24
+checked_on: 2026-12-19
+notes:
+  - Singapore endpoint, International deployment. Snapshot list prices. Implicit cache hits cost 20% of input.

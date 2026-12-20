@@ -1,0 +1,8 @@
+id: xai/grok-4-5
+developer: xai
+name: Grok 4.5
+status: active
+aliases:
+  - grok-4.5
+context_tokens: 500000
+checked_on: 2026-12-19

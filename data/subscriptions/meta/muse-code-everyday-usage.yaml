@@ -1,0 +1,16 @@
+id: meta/muse-code-everyday-usage
+provider: meta
+name: Muse Code Everyday Usage
+status: active
+limits_raw: Send 10-50 prompts every 5 hours
+models:
+  - model: meta/muse-spark-1-3
+  - model: meta/muse-wonder-1-0
+prices:
+  - market: US
+    period: monthly
+    amount: 5
+    currency: USD
+    checked_on: 2026-12-19
+notes:
+  - Muse Spark is represented by the current Spark 1.3 version.

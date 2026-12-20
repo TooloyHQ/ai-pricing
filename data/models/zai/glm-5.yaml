@@ -1,0 +1,8 @@
+id: zai/glm-5
+developer: zai
+name: GLM-5
+status: active
+aliases:
+  - glm-5
+context_tokens: 200000
+checked_on: 2026-12-19

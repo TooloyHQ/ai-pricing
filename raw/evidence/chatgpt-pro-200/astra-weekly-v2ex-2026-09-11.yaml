@@ -1,0 +1,18 @@
+url: https://www.v2ex.com/t/1241470
+author: msg7086
+published_on: 2026-09-11
+license: none stated
+subscription: openai/chatgpt-pro-200
+model: openai/gpt-6-astra
+window: weekly
+share_used: 0.75
+tokens:
+  input: 16835563
+  cache_read: 584864000
+  output: 3374930
+  total: 605074493
+summary: >-
+  ChatGPT Pro 20X ($200 plan, before the November 2026 Pro tier changes). The author summed Codex session tokens
+  since the last limit reset, all GPT-6 Astra at light and medium effort, no fast mode, under 272K context. The
+  75% share is the author's assumption of the weekly limit used, not a meter reading; the author extrapolates
+  about 807M tokens per week. Cache writes were zero.

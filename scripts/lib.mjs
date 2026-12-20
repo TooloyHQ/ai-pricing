@@ -14,7 +14,7 @@ export const KINDS = {
   usage: { schema: "usage", depth: 2 },
 };
 
-/** Standard workload used for `blended` prices; see CONVENTIONS.md. */
+/** Standard workload used for `blended` prices; see docs/CONVENTIONS.md. */
 export const WORKLOADS = {
   "cache-heavy-v1": { cache_read: 0.97, input: 0.025, output: 0.005 },
 };

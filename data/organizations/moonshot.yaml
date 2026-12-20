@@ -1,0 +1,10 @@
+id: moonshot
+name: Moonshot AI
+website: https://www.kimi.ai
+pricing_pages:
+  api:
+    url: https://platform.kimi.ai/docs/pricing/chat
+    label: Kimi API inference pricing
+  subscriptions:
+    url: https://www.kimi.ai/help/membership/membership-pricing
+    label: Kimi international membership (US, USD)
