@@ -14,22 +14,22 @@ tiers:
     when:
       input_tokens:
         lte: 272000
-    input: 2
-    output: 12
-    cache_read: 0.2
+    input: 4
+    output: 24
+    cache_read: 0.4
     cache_write:
-      30m: 2.5
-      12h: 5
+      30m: 5
+      12h: 10
   - id: long-context
     label: Long context
     note: "> 272K input tokens"
     when:
       input_tokens:
         gt: 272000
-    input: 4
-    output: 18
-    cache_read: 0.4
+    input: 8
+    output: 36
+    cache_read: 0.8
     cache_write:
-      30m: 5
-      12h: 10
+      30m: 10
+      12h: 20
 checked_on: 2026-12-19
