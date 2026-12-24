@@ -4,7 +4,7 @@
     "data": "CC-BY-4.0",
     "code": "MIT"
   },
-  "checked_through": "2026-12-19",
+  "checked_through": "2026-12-23",
   "files": {
     "organizations.json": {
       "sha256": "ee788ca604e3521e2045db8ff711f7455a7a12c802edf9a6afaa9a1a220fb158",
@@ -22,8 +22,8 @@
       "records": 31
     },
     "api.json": {
-      "sha256": "b83f221cd99a790ba4bac0960a5410b5ee0174d6680d41dd12f9f3c75291d6b0",
-      "bytes": 44041,
+      "sha256": "5edaab5cc7c23575e1fc56b23a4fc080162e901e230d419efbc51dcdb99929f8",
+      "bytes": 44049,
       "records": 63
     },
     "usage.json": {
@@ -32,13 +32,13 @@
       "records": 4
     },
     "offers.json": {
-      "sha256": "e3b8c5e2d41a7cc0ab2786061a3d59b03c5c0a0f89d04beef3dabe3253a4a13b",
-      "bytes": 118885,
+      "sha256": "033ff513eeb445ac86214ea9dc285fa48f9fbc03aa5bab089ba735d429a4f7ce",
+      "bytes": 118895,
       "records": 151
     },
     "offers.csv": {
-      "sha256": "40ddb18ab4294329c0d54de8a84a81cda2a37709def665790b89fe36b3f18c61",
-      "bytes": 29831,
+      "sha256": "c1d31a26dd4a5fe58b69fd26b8953bac7056cf844b1b5ead376326f5585932eb",
+      "bytes": 29841,
       "records": 151
     }
   }
