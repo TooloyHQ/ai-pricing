@@ -5,6 +5,8 @@ Releases use semantic version tags `vMAJOR.MINOR.PATCH`. What bumps which number
 ## Unreleased
 
 - Updated the API prices of 10 OpenAI models from the official page (checked 2026-12-23).
+- Attribution for the data now links to https://tooloy.com/compare/ai-pricing instead of this repository. Releases up to `v0.0.2` keep the terms they were published with.
+- Added `CITATION.cff` and `.zenodo.json`.
 
 ## v0.0.2 (2026-12-20)
 

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and link to https://tooloy.com/compare/ai-pricing"
+type: dataset
+title: "AI Subscription Plans and API Prices"
+abstract: >-
+  An open dataset of AI subscription plans and pay-as-you-go API prices. Prices come from the
+  providers' official pages and carry the date they were last checked. Subscriptions list US monthly prices, included
+  models and the provider's usage-limit wording; API prices are per 1M tokens, with tiers for context length, cache
+  writes, dated rates, service level and peak hours. Estimates of monthly tokens are a separate, unofficial layer.
+authors:
+  - name: "Tooloy"
+    website: "https://tooloy.com"
+version: "v0.0.2"
+date-released: "2026-12-20"
+license: CC-BY-4.0
+url: "https://tooloy.com/compare/ai-pricing"
+repository-code: "https://github.com/TooloyHQ/ai-pricing"
+keywords:
+  - "AI pricing"
+  - "LLM API pricing"
+  - "AI subscriptions"
+  - "token prices"
+  - "large language models"
+  - "open data"

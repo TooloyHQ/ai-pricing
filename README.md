@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-An open dataset of AI subscription plans and pay-as-you-go API prices, with each provider's official pricing pages and a check date on every value.
+An open dataset of AI subscription plans and pay-as-you-go API prices, with each provider's official pricing pages and a check date on every value. Maintained by [Tooloy](https://tooloy.com/compare/ai-pricing).
 
 - **Subscriptions**: price per market, included models and the provider's usage-limit wording. Estimates of monthly tokens are a separate layer, each computed from evidence kept in `raw/evidence/`.
 - **API**: base price per 1M tokens plus structured tiers (long context, cache write durations, dated rates, service tiers, peak and off-peak hours).
@@ -69,7 +69,7 @@ The [price-check workflow](.github/workflows/price-check.yml) runs daily. Change
 
 ## License
 
-- Data (`data/`, `raw/`, `dist/`): [CC BY 4.0](LICENSE-DATA). Credit "TooloyHQ/ai-pricing" with a link to this repository.
+- Data (`data/`, `raw/`, `dist/`): [CC BY 4.0](LICENSE-DATA). Credit "TooloyHQ/ai-pricing" with a link to https://tooloy.com/compare/ai-pricing. To cite the dataset, use [CITATION.cff](CITATION.cff).
 - Code (`scripts/`, `schema/`): [MIT](LICENSE).
 - Third-party evidence keeps its own license; see [SOURCES.md](docs/SOURCES.md).
 
