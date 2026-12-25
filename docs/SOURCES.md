@@ -16,8 +16,8 @@
 | DeepSeek | API prices (USD; the Chinese page lists CNY prices) | https://api-docs.deepseek.com/quick_start/pricing |
 | Moonshot AI | Kimi K3 series, context windows and cache writes | https://platform.kimi.ai/docs/pricing/chat |
 | Moonshot AI | Kimi batch pricing | https://platform.kimi.ai/docs/pricing/batch |
-| Alibaba Cloud | Qwen International list prices in Singapore, including dated 3.7 snapshots | https://www.alibabacloud.com/help/en/model-studio/model-pricing |
-| Alibaba Cloud | Qwen implicit cache discounts and model exceptions | https://www.alibabacloud.com/help/en/model-studio/context-cache/ |
+| Alibaba | Qwen International list prices in Singapore, including dated 3.7 snapshots | https://www.alibabacloud.com/help/en/model-studio/model-pricing |
+| Alibaba | Qwen implicit cache discounts and model exceptions | https://www.alibabacloud.com/help/en/model-studio/context-cache/ |
 | Z.ai | GLM API and cached input prices | https://docs.z.ai/guides/overview/pricing |
 | Z.ai | GLM context windows | [5.4](https://docs.z.ai/guides/llm/glm-5.4), [5.3](https://docs.z.ai/guides/llm/glm-5.3), [5.3 Flash and FlashX](https://docs.z.ai/guides/vlm/glm-5.3-flash) |
 | Moonshot AI | US monthly prices and Agent credits | [International monthly billing](https://www.kimi.ai/help/membership/membership-pricing), [benefits](https://www.kimi.ai/help/membership/membership-overview), [US App Store](https://apps.apple.com/us/app/kimi-your-personal-ai-agent/id6474233312) |

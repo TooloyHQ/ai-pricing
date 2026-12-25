@@ -112,6 +112,14 @@
     "checked_on": "2026-12-10"
   },
   {
+    "id": "anthropic/claude-opus-5-6",
+    "developer": "anthropic",
+    "name": "Claude Opus 5.6",
+    "status": "active",
+    "context_tokens": 1000000,
+    "checked_on": "2026-12-25"
+  },
+  {
     "id": "anthropic/claude-sonnet-5",
     "developer": "anthropic",
     "name": "Claude Sonnet 5",
@@ -126,6 +134,14 @@
     "status": "active",
     "context_tokens": 1000000,
     "checked_on": "2026-12-10"
+  },
+  {
+    "id": "anthropic/claude-sonnet-5-6",
+    "developer": "anthropic",
+    "name": "Claude Sonnet 5.6",
+    "status": "active",
+    "context_tokens": 1000000,
+    "checked_on": "2026-12-25"
   },
   {
     "id": "deepseek/deepseek-v4-1-flash",

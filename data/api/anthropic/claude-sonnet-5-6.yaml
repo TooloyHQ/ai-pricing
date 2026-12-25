@@ -1,0 +1,19 @@
+model: anthropic/claude-sonnet-5-6
+provider: anthropic
+status: active
+currency: USD
+unit: per_mtok
+caching: explicit
+cache_write_durations:
+  - 5m
+  - 1h
+tiers:
+  - id: standard
+    label: Standard
+    input: 2
+    output: 10
+    cache_read: 0.1
+    cache_write:
+      5m: 2.5
+      1h: 4
+checked_on: 2026-12-25
