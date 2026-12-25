@@ -4,6 +4,10 @@ Releases use semantic version tags `vMAJOR.MINOR.PATCH`. What bumps which number
 
 ## Unreleased
 
+- Updated the API prices of 10 OpenAI models from the official page (checked 2026-12-23).
+
+## v0.0.2 (2026-12-20)
+
 - Added 19 models and 18 API price records covering Meta Muse, Cloudflare-hosted Llama, Mistral, MiniMax and additional GLM versions. Muse Wonder Full is subscription-only.
 - Added 16 US monthly plans across Kimi, Z.ai, Meta, Mistral and MiniMax. Kimi prices and Agent credits follow the international monthly plans, verified against US App Store prices. MiniMax M Plan is verified manually.
 
@@ -14,8 +18,6 @@ Releases use semantic version tags `vMAJOR.MINOR.PATCH`. What bumps which number
 
 - Added Gemini Helium and GPT-6.3 Astra API rates and context windows. Updated Google AI and ChatGPT plan coverage, including GPT-6.2 Astra and GPT-6.1 Terra.
 - Updated the Google price check for embedded HTML tables and isolated OpenAI Standard rates from Fast and Ultrafast rates.
-
-## v0.0.2 (2026-12-11)
 
 - New organization: DeepSeek, API only (no subscriptions). DeepSeek V4.1 Flash and DeepSeek V4 Pro, USD prices from the English pricing page, with a daily price check.
 - API prices: optional `peak_hours` and the tier condition `when.hours` (`peak` / `off_peak`) for time-of-day rates. The peak tier is the base tier.
