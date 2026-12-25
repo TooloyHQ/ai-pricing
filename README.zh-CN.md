@@ -2,6 +2,8 @@
 
 [English](README.md) | 简体中文
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25622606.svg)](https://doi.org/10.5281/zenodo.25622606)
+
 一个开放的 AI 订阅套餐和 API 按量计费数据集。每项价格都可追溯到服务商的官方定价页，并附有最近核实日期。本数据集由 [Tooloy](https://tooloy.com/compare/ai-pricing) 维护。
 
 - **订阅套餐**按市场记录价格、包含的模型和服务商对用量限制的原文说明。每月可用 token 数单独估算，依据保存在 `raw/evidence/`。
@@ -71,7 +73,7 @@ pnpm check-prices --org openai     # 仅核查指定服务商
 
 ## 许可证
 
-- 数据（`data/`、`raw/`、`dist/`）采用 [CC BY 4.0](LICENSE-DATA)。使用时请注明来源 “TooloyHQ/ai-pricing” 并附上链接 https://tooloy.com/compare/ai-pricing 。引用格式见 [CITATION.cff](CITATION.cff)。
+- 数据（`data/`、`raw/`、`dist/`）采用 [CC BY 4.0](LICENSE-DATA)。使用时请注明来源 “TooloyHQ/ai-pricing” 并附上链接 https://tooloy.com/compare/ai-pricing 。引用格式见 [CITATION.cff](CITATION.cff)，也可使用代表全部版本的 DOI [10.5281/zenodo.25622606](https://doi.org/10.5281/zenodo.25622606)。
 - 代码（`scripts/`、`schema/`）采用 [MIT 许可证](LICENSE)。
 - 第三方证据沿用其原有许可证，详见[数据来源](docs/SOURCES.md)。
 

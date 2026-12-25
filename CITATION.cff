@@ -12,6 +12,7 @@ authors:
     website: "https://tooloy.com"
 version: "v0.0.3"
 date-released: "2026-12-25"
+doi: "10.5281/zenodo.25622606"
 license: CC-BY-4.0
 url: "https://tooloy.com/compare/ai-pricing"
 repository-code: "https://github.com/TooloyHQ/ai-pricing"
