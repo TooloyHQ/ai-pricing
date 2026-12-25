@@ -2,7 +2,7 @@
 
 Releases use semantic version tags `vMAJOR.MINOR.PATCH`. What bumps which number is defined in [CONVENTIONS.md](docs/CONVENTIONS.md#versioning): before `v1.0.0`, only a breaking change to `dist/v1` bumps MINOR; new data, coverage and optional fields are PATCH releases.
 
-## Unreleased
+## v0.0.3 (2026-12-25)
 
 - Corrected the API prices of 10 OpenAI models. `v0.0.2` listed their Fast or Ultrafast rates as Standard rates, 2 to 6 times too high; use `v0.0.3` instead. Affected: GPT-5.6 Luna, Sol and Terra; GPT-6 Astra, Luna and Sol; GPT-6.1 Sol and Terra; GPT-6.2 Astra and Sol.
 - Added Claude Opus 5.6 and Claude Sonnet 5.6: API prices, context windows and Claude Pro, Max and Ultra coverage.

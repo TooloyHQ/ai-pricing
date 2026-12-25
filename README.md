@@ -13,7 +13,7 @@ An open dataset of AI subscription plans and pay-as-you-go API prices, with each
 Read the generated files in [`dist/v1/`](dist/v1/), pinned to a release tag (`vX.Y.Z`, see [CHANGELOG.md](CHANGELOG.md)):
 
 ```
-https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.2/dist/v1/offers.json
+https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.3/dist/v1/offers.json
 ```
 
 Releases before `v1.0.0` may still change the shape of `dist/v1`; pin an exact tag.

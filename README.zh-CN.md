@@ -13,7 +13,7 @@
 可直接读取 [`dist/v1/`](dist/v1/) 中的文件。建议在 URL 中指定确切的发布标签（`vX.Y.Z`），可用版本见[更新日志](CHANGELOG.md)。
 
 ```
-https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.2/dist/v1/offers.json
+https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.3/dist/v1/offers.json
 ```
 
 在 `v1.0.0` 之前，`dist/v1` 的数据结构仍可能变化，请固定使用具体版本。结构稳定后，破坏性变更将发布到 `dist/v2`。

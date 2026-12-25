@@ -10,8 +10,8 @@ abstract: >-
 authors:
   - name: "Tooloy"
     website: "https://tooloy.com"
-version: "v0.0.2"
-date-released: "2026-12-20"
+version: "v0.0.3"
+date-released: "2026-12-25"
 license: CC-BY-4.0
 url: "https://tooloy.com/compare/ai-pricing"
 repository-code: "https://github.com/TooloyHQ/ai-pricing"
