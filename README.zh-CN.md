@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25622606.svg)](https://doi.org/10.5281/zenodo.25622606)
 
-一个开放的 AI 订阅套餐和 API 按量计费数据集。每项价格都可追溯到服务商的官方定价页，并附有最近核实日期。本数据集由 [Tooloy](https://tooloy.com/compare/ai-pricing) 维护。
+一个开放的 AI 订阅套餐和 API 按量计费数据集。每项价格都可追溯到服务商的官方定价页，并附有最近核实日期。本数据集由 [Tooloy](https://tooloy.com/) 维护，可在 https://tooloy.com/compare/ai-pricing 浏览和比较价格。
 
 - **订阅套餐**按市场记录价格、包含的模型和服务商对用量限制的原文说明。每月可用 token 数单独估算，依据保存在 `raw/evidence/`。
 - **API 价格**以每百万 token 为单位，包含基础价格和有条件适用的价格，例如长上下文、不同缓存写入时长、特定日期、不同服务等级及高峰与非高峰时段。
