@@ -7,8 +7,8 @@
   "checked_through": "2026-12-19",
   "files": {
     "organizations.json": {
-      "sha256": "ee788ca604e3521e2045db8ff711f7455a7a12c802edf9a6afaa9a1a220fb158",
-      "bytes": 4241,
+      "sha256": "da46d73f084ccd9834bb4c4e9a693b9f1cc9b70f9a04fdb4790979d904d4bd4b",
+      "bytes": 4235,
       "records": 12
     },
     "models.json": {
@@ -32,13 +32,13 @@
       "records": 4
     },
     "offers.json": {
-      "sha256": "e3b8c5e2d41a7cc0ab2786061a3d59b03c5c0a0f89d04beef3dabe3253a4a13b",
-      "bytes": 118885,
+      "sha256": "60e26e02d7d3e41d691dc780d1dc7cb03fa5c20076104fea353323be5d7a7805",
+      "bytes": 118813,
       "records": 151
     },
     "offers.csv": {
-      "sha256": "40ddb18ab4294329c0d54de8a84a81cda2a37709def665790b89fe36b3f18c61",
-      "bytes": 29831,
+      "sha256": "a47150e69e9c37efdab8e1556fdd46b704f4d2e32916497171ce507c9b5faa9f",
+      "bytes": 29759,
       "records": 151
     }
   }
