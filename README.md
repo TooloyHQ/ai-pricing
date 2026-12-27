@@ -2,7 +2,9 @@
 
 English | [简体中文](README.zh-CN.md)
 
-An open dataset of AI subscription plans and pay-as-you-go API prices, with each provider's official pricing pages and a check date on every value.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25622606.svg)](https://doi.org/10.5281/zenodo.25622606)
+
+An open dataset of AI subscription plans and pay-as-you-go API prices, with each provider's official pricing pages and a check date on every value. Maintained by [Tooloy](https://tooloy.com/). Browse and compare the prices at https://tooloy.com/compare/ai-pricing.
 
 - **Subscriptions**: price per market, included models and the provider's usage-limit wording. Estimates of monthly tokens are a separate layer, each computed from evidence kept in `raw/evidence/`.
 - **API**: base price per 1M tokens plus structured tiers (long context, cache write durations, dated rates, service tiers, peak and off-peak hours).
@@ -13,7 +15,7 @@ An open dataset of AI subscription plans and pay-as-you-go API prices, with each
 Read the generated files in [`dist/v1/`](dist/v1/), pinned to a release tag (`vX.Y.Z`, see [CHANGELOG.md](CHANGELOG.md)):
 
 ```
-https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.2/dist/v1/offers.json
+https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.3/dist/v1/offers.json
 ```
 
 Releases before `v1.0.0` may still change the shape of `dist/v1`; pin an exact tag.
@@ -69,7 +71,7 @@ The [price-check workflow](.github/workflows/price-check.yml) runs daily. Change
 
 ## License
 
-- Data (`data/`, `raw/`, `dist/`): [CC BY 4.0](LICENSE-DATA). Credit "TooloyHQ/ai-pricing" with a link to this repository.
+- Data (`data/`, `raw/`, `dist/`): [CC BY 4.0](LICENSE-DATA). Credit "TooloyHQ/ai-pricing" with a link to https://tooloy.com/compare/ai-pricing. To cite the dataset, use [CITATION.cff](CITATION.cff) or the DOI [10.5281/zenodo.25622606](https://doi.org/10.5281/zenodo.25622606), which covers all versions.
 - Code (`scripts/`, `schema/`): [MIT](LICENSE).
 - Third-party evidence keeps its own license; see [SOURCES.md](docs/SOURCES.md).
 

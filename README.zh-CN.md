@@ -2,7 +2,9 @@
 
 [English](README.md) | 简体中文
 
-一个开放的 AI 订阅套餐和 API 按量计费数据集。每项价格都可追溯到服务商的官方定价页，并附有最近核实日期。
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25622606.svg)](https://doi.org/10.5281/zenodo.25622606)
+
+一个开放的 AI 订阅套餐和 API 按量计费数据集。每项价格都可追溯到服务商的官方定价页，并附有最近核实日期。本数据集由 [Tooloy](https://tooloy.com/) 维护，可在 https://tooloy.com/compare/ai-pricing 浏览和比较价格。
 
 - **订阅套餐**按市场记录价格、包含的模型和服务商对用量限制的原文说明。每月可用 token 数单独估算，依据保存在 `raw/evidence/`。
 - **API 价格**以每百万 token 为单位，包含基础价格和有条件适用的价格，例如长上下文、不同缓存写入时长、特定日期、不同服务等级及高峰与非高峰时段。
@@ -13,7 +15,7 @@
 可直接读取 [`dist/v1/`](dist/v1/) 中的文件。建议在 URL 中指定确切的发布标签（`vX.Y.Z`），可用版本见[更新日志](CHANGELOG.md)。
 
 ```
-https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.2/dist/v1/offers.json
+https://cdn.jsdelivr.net/gh/TooloyHQ/ai-pricing@v0.0.3/dist/v1/offers.json
 ```
 
 在 `v1.0.0` 之前，`dist/v1` 的数据结构仍可能变化，请固定使用具体版本。结构稳定后，破坏性变更将发布到 `dist/v2`。
@@ -71,7 +73,7 @@ pnpm check-prices --org openai     # 仅核查指定服务商
 
 ## 许可证
 
-- 数据（`data/`、`raw/`、`dist/`）采用 [CC BY 4.0](LICENSE-DATA)。使用时请注明来源 “TooloyHQ/ai-pricing” 并附上本仓库链接。
+- 数据（`data/`、`raw/`、`dist/`）采用 [CC BY 4.0](LICENSE-DATA)。使用时请注明来源 “TooloyHQ/ai-pricing” 并附上链接 https://tooloy.com/compare/ai-pricing 。引用格式见 [CITATION.cff](CITATION.cff)，也可使用代表全部版本的 DOI [10.5281/zenodo.25622606](https://doi.org/10.5281/zenodo.25622606)。
 - 代码（`scripts/`、`schema/`）采用 [MIT 许可证](LICENSE)。
 - 第三方证据沿用其原有许可证，详见[数据来源](docs/SOURCES.md)。
 

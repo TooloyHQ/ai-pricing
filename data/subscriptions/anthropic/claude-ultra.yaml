@@ -4,7 +4,9 @@ name: Claude Ultra
 status: active
 limits_raw: 10x Pro usage every week; no 5-hour limit
 models:
+  - model: anthropic/claude-opus-5-6
   - model: anthropic/claude-opus-5-5
+  - model: anthropic/claude-sonnet-5-6
   - model: anthropic/claude-sonnet-5-5
   - model: anthropic/claude-haiku-5-5
   - model: anthropic/claude-fable-5-2
@@ -15,6 +17,6 @@ prices:
     amount: 200
     currency: USD
     tax_included: false
-    checked_on: 2026-12-19
+    checked_on: 2026-12-25
 notes:
-  - Official monthly-billing price and usage wording; the page lists Opus, Sonnet and Haiku, recorded as the current versions. "No 5-hour limit" applies to verified accounts.
+  - Official monthly-billing price and usage wording; the page lists Opus, Sonnet and Haiku, recorded as the current versions plus Opus 5.5 and Sonnet 5.5, which remain selectable. "No 5-hour limit" applies to verified accounts.

@@ -68,11 +68,11 @@ Prices are recorded in the currency of the page in `pricing_pages`, never conver
 4. `data/subscriptions/<id>/<slug>.yaml` per plan, if any: included `models`, `limits_raw` in the provider's words, `prices[]` per market and period.
 5. Usage estimates only with evidence that meets [Usage estimates](#usage-estimates); otherwise none.
 6. `scripts/check/<id>.mjs` (optional, recommended): parse each page in `pricing_pages` and return facts for every tracked value, following the existing checks. Report entries on the page that `data/` does not track as `untracked`, and fail (throw) when the page no longer has the shape the parser expects. Without a check, the organization's values are only confirmed by hand (`checked_on`).
-7. Add the pages to [the sources list](SOURCES.md) and update coverage in the [English README](../README.md) and [Chinese README](../README.zh-CN.md), then `pnpm validate`, `pnpm build`, `pnpm check-prices --org <id>`, and a `CHANGELOG.md` entry (a new organization is a PATCH release before `v1.0.0`, see [Versioning](#versioning)).
+7. Add the pages to [the sources list](SOURCES.md) and update coverage in the [English README](../README.md), the [Chinese README](../README.zh-CN.md) and the `description` in `.zenodo.json`, then `pnpm validate`, `pnpm build`, `pnpm check-prices --org <id>`, and a `CHANGELOG.md` entry (a new organization is a PATCH release before `v1.0.0`, see [Versioning](#versioning)).
 
 ## Versioning
 
-Releases are git tags `vMAJOR.MINOR.PATCH` on a commit whose `dist/` was built from its `data/`. A tag is never moved or reused; each has a `## vX.Y.Z (YYYY-MM-DD)` section in `CHANGELOG.md`, which is moved there from `## Unreleased` in the release commit.
+Releases are git tags `vMAJOR.MINOR.PATCH` on a commit whose `dist/` was built from its `data/`. A tag is never moved or reused; each has a `## vX.Y.Z (YYYY-MM-DD)` section in `CHANGELOG.md`, which is moved there from `## Unreleased` in the release commit. The release commit also sets `version` and `date-released` in `CITATION.cff` and the tag in the README download URLs.
 
 What a change is:
 
