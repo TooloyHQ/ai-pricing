@@ -7,7 +7,7 @@ Releases use semantic version tags `vMAJOR.MINOR.PATCH`. What bumps which number
 - Added 19 models and 18 API price records covering Meta Muse, Cloudflare-hosted Llama, Mistral, MiniMax and additional GLM versions. Muse Wonder Full is subscription-only.
 - Added 16 US monthly plans across Kimi, Z.ai, Meta, Mistral and MiniMax. Kimi prices and Agent credits follow the international monthly plans, verified against US App Store prices. MiniMax M Plan is verified manually.
 
-- Added USD API pricing and daily checks for 12 models from Moonshot AI, Alibaba Cloud and Z.ai. Coverage includes Kimi K3 batch and highspeed rates, Qwen International list prices and GLM cached input.
+- Added USD API pricing and daily checks for 12 models from Moonshot AI, Alibaba and Z.ai. Coverage includes Kimi K3 batch and highspeed rates, Qwen International list prices and GLM cached input.
 
 - Added Grok (SpaceXSI, ID `xai`), seven text API models with short and long context rates, four US monthly X Subscription plans and daily price checks.
 - Updated DeepSeek V4.1 Flash to the 1214 revision. Peak and off-peak USD rates for Flash and V4 Pro are unchanged.
