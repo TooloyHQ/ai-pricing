@@ -27,14 +27,33 @@ function paidValues(cell) {
     });
 }
 
+/**
+ * US monthly price by plan name. Google serves one of two layouts at random for the same URL:
+ * - with a comparison table, whose header reads "Google AI Pro $19.99/mo";
+ * - with plan cards only: "Google AI Pro <description> $19.99 / month", and for the Ultra variants
+ *   "Google AI Ultra <description> Starting at: $99.99 / month $99.99 / month: 5x higher usage limits vs. AI Pro".
+ */
+function planPrices(text) {
+  const table = [...text.matchAll(/(Google AI [A-Z]\w*(?: \d+x)?) \$(\d[\d,.]*)\/mo/g)];
+  if (table.length) return new Map(table.map((m) => [m[1], money(`$${m[2]}`)]));
+  const prices = new Map();
+  // Skip "Starting at:" (the Ultra variants are read below) and introductory prices ("$9.99 / month for 2 months").
+  for (const m of text.matchAll(/(Google AI [A-Z]\w*) ((?:(?!Google AI [A-Z])[^$]){0,300})(\$\d[\d,.]*) \/ month(?! for\b)/g)) {
+    if (!/Starting at:? $/.test(m[2])) prices.set(m[1], money(m[3]));
+  }
+  for (const m of text.matchAll(/(\$\d[\d,.]*) \/ month: (\d+x) higher usage limits vs\. AI Pro/g)) {
+    prices.set(`Google AI Ultra ${m[2]}`, money(m[1]));
+  }
+  return prices;
+}
+
 export default [
   {
     kind: "subscriptions",
     parse(html, data) {
       const text = htmlText(html);
-      // Comparison table header: "Google AI Pro $19.99/mo".
-      const onPage = new Map([...text.matchAll(/(Google AI [A-Z]\w*(?: \d+x)?) \$(\d[\d,.]*)\/mo/g)].map((m) => [m[1], money(`$${m[2]}`)]));
-      if (!onPage.size) throw new Error("plan comparison table not found");
+      const onPage = planPrices(text);
+      if (!onPage.size) throw new Error("plan prices not found in the comparison table or the plan cards");
       const facts = [];
       const subs = data.subscriptions.filter((e) => e.doc.provider === "google");
       for (const entry of subs) {
